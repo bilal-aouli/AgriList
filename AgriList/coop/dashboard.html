@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F5C45">
+  <title>لوحة التعاونيات | Agrilink</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/coop.css">
+</head>
+<body class="coop-area">
+  <main class="coop-dashboard-page">
+    <header class="coop-topbar">
+      <a class="coop-brand" href="../index.html"><span class="coop-brand-mark">A</span><span>Agrilink</span></a>
+      <nav class="coop-nav" aria-label="التنقل">
+        <a class="is-active" href="dashboard.html">لوحة التحكم</a>
+        <a href="products.html">المنتوجات</a>
+      </nav>
+      <a class="coop-logout" href="../login.html">خروج</a>
+    </header>
+
+    <section class="coop-page-intro">
+      <div>
+        <p class="coop-eyebrow">فضاء التعاونية · وضع تجريبي</p>
+        <h1>مرحبا بك في لوحة التحكم</h1>
+        <p>تابع ملخص نشاط التعاونية وآخر الطلبات.</p>
+      </div>
+      <a class="coop-primary-link" href="products.html">تدبير المنتوجات <span aria-hidden="true">←</span></a>
+    </section>
+
+    <p class="coop-demo-note">بيانات تجريبية للعرض فقط؛ الأرقام والطلبات غير مرتبطة بقاعدة بيانات.</p>
+
+    <section class="coop-stat-grid" aria-label="ملخص النشاط">
+      <article class="coop-stat-card">
+        <span class="coop-stat-icon products-icon" aria-hidden="true">▤</span>
+        <p>عدد المنتجات</p>
+        <strong>12</strong>
+        <span class="stat-caption">منتج تجريبي</span>
+      </article>
+      <article class="coop-stat-card">
+        <span class="coop-stat-icon orders-icon" aria-hidden="true">▣</span>
+        <p>عدد الطلبات</p>
+        <strong>8</strong>
+        <span class="stat-caption">طلب تجريبي</span>
+      </article>
+    </section>
+
+    <section class="latest-orders" aria-labelledby="latest-orders-title">
+      <div class="section-heading-row">
+        <div>
+          <p class="coop-eyebrow">النشاط الأخير</p>
+          <h2 id="latest-orders-title">آخر الطلبات</h2>
+        </div>
+        <a class="text-link" href="products.html">عرض المنتوجات</a>
+      </div>
+      <div class="table-scroll">
+        <table class="coop-table orders-table">
+          <thead>
+            <tr><th>رقم الطلب</th><th>الزبون</th><th>التاريخ</th><th>المبلغ</th><th>الحالة</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="رقم الطلب">#AG-1048</td><td data-label="الزبون">سلمى أ.</td><td data-label="التاريخ">30/11/2026</td><td data-label="المبلغ">240 درهم</td><td data-label="الحالة"><span class="order-status status-new">جديد</span></td></tr>
+            <tr><td data-label="رقم الطلب">#AG-1047</td><td data-label="الزبون">يوسف م.</td><td data-label="التاريخ">29/11/2026</td><td data-label="المبلغ">120 درهم</td><td data-label="الحالة"><span class="order-status status-preparing">قيد التحضير</span></td></tr>
+            <tr><td data-label="رقم الطلب">#AG-1046</td><td data-label="الزبون">مريم ب.</td><td data-label="التاريخ">28/11/2026</td><td data-label="المبلغ">85 درهم</td><td data-label="الحالة"><span class="order-status status-done">مكتمل</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

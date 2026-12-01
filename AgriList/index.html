@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F5C45">
+  <title>Agrilink | مرحباً بكم</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/coop.css">
+</head>
+<body>
+  <main class="coop-login portal-page welcome-page">
+    <div class="portal-wrap">
+      <header class="portal-header">
+        <a class="brand" href="index.html" aria-label="Agrilink">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span class="brand-name">Agrilink</span>
+        </a>
+        <fieldset class="language-picker">
+          <legend class="visually-hidden">اختار اللغة / Choisir la langue / Choose language</legend>
+          <input type="radio" name="language" id="language-ar" checked><label for="language-ar" lang="ar">ع</label>
+          <input type="radio" name="language" id="language-fr"><label for="language-fr" lang="fr">FR</label>
+          <input type="radio" name="language" id="language-en"><label for="language-en" lang="en">EN</label>
+        </fieldset>
+      </header>
+
+      <section class="portal-hero welcome-hero">
+        <span class="hero-kicker">
+          <span class="copy-ar">مرحبا بكم في</span>
+          <span class="copy-fr" lang="fr">Bienvenue sur</span>
+          <span class="copy-en" lang="en">Welcome to</span>
+        </span>
+        <h1>
+          <span class="copy-ar">خيرات بلادنا، بين يديك</span>
+          <span class="copy-fr" lang="fr">Les richesses de notre terroir, à portée de main</span>
+          <span class="copy-en" lang="en">The best of our land, at your fingertips</span>
+        </h1>
+        <p>
+          <span class="copy-ar">اكتشف منتوجات أصيلة من تعاونيات مغربية، وتواصل مباشرة مع الناس اللي كينتجوها.</span>
+          <span class="copy-fr" lang="fr">Découvrez des produits authentiques de coopératives marocaines et contactez directement leurs producteurs.</span>
+          <span class="copy-en" lang="en">Discover authentic products from Moroccan cooperatives and connect directly with their makers.</span>
+        </p>
+      </section>
+
+      <section class="role-grid welcome-role-grid" aria-label="اختار المساحة المناسبة">
+        <a class="role-card role-admin" href="login.html">
+          <span class="role-icon" aria-hidden="true">⚙</span>
+          <span class="role-title"><span class="copy-ar">الإدارة</span><span class="copy-fr" lang="fr">Administration</span><span class="copy-en" lang="en">Administration</span></span>
+          <span class="role-description"><span class="copy-ar">تدبير التعاونيات المسجلة وتحديث معلوماتها.</span><span class="copy-fr" lang="fr">Gérer les coopératives inscrites et mettre leurs informations à jour.</span><span class="copy-en" lang="en">Manage listed cooperatives and update their information.</span></span>
+          <span class="role-link"><span class="copy-ar">دخول الإدارة</span><span class="copy-fr" lang="fr">Se connecter</span><span class="copy-en" lang="en">Admin sign in</span><span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="role-card role-coop" href="owners.html">
+          <span class="role-icon" aria-hidden="true">♧</span>
+          <span class="role-title"><span class="copy-ar">أصحاب التعاونيات</span><span class="copy-fr" lang="fr">Coopératives</span><span class="copy-en" lang="en">Cooperative owners</span></span>
+          <span class="role-description"><span class="copy-ar">تعرف على طريقة طلب إضافة تعاونية للموقع.</span><span class="copy-fr" lang="fr">Découvrez comment demander l’ajout de votre coopérative.</span><span class="copy-en" lang="en">Find out how to request your cooperative’s addition.</span></span>
+          <span class="role-link"><span class="copy-ar">فضاء التعاونيات</span><span class="copy-fr" lang="fr">Espace coopératives</span><span class="copy-en" lang="en">Cooperative space</span><span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="role-card role-customer" href="customers.html">
+          <span class="role-icon" aria-hidden="true">⌕</span>
+          <span class="role-title"><span class="copy-ar">الزبائن</span><span class="copy-fr" lang="fr">Clients</span><span class="copy-en" lang="en">Customers</span></span>
+          <span class="role-description"><span class="copy-ar">تصفح التعاونيات واكتشف المنتوجات المحلية.</span><span class="copy-fr" lang="fr">Parcourez les coopératives et découvrez les produits locaux.</span><span class="copy-en" lang="en">Browse cooperatives and discover local products.</span></span>
+          <span class="role-link"><span class="copy-ar">اكتشف المنتوجات</span><span class="copy-fr" lang="fr">Découvrir les produits</span><span class="copy-en" lang="en">Explore products</span><span aria-hidden="true">↗</span></span>
+        </a>
+      </section>
+      <footer class="portal-footer"><span class="copy-ar">تعاونيات محلية ومنتوجات مغربية</span><span class="copy-fr" lang="fr">Coopératives locales et produits marocains</span><span class="copy-en" lang="en">Local cooperatives and Moroccan products</span></footer>
+    </div>
+  </main>
+  <script>
+    document.querySelectorAll('input[name="language"]').forEach((choice) => choice.addEventListener('change', () => {
+      const lang = choice.id === 'language-fr' ? 'fr' : choice.id === 'language-en' ? 'en' : 'ar';
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    }));
+  </script>
+</body>
+</html>
+
+

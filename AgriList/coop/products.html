@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F5C45">
+  <title>المنتوجات | Agrilink</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/coop.css">
+</head>
+<body class="coop-area">
+  <main class="coop-dashboard-page">
+    <header class="coop-topbar">
+      <a class="coop-brand" href="../index.html"><span class="coop-brand-mark">A</span><span>Agrilink</span></a>
+      <nav class="coop-nav" aria-label="التنقل">
+        <a href="dashboard.html">لوحة التحكم</a>
+        <a class="is-active" href="products.html">المنتوجات</a>
+      </nav>
+      <a class="coop-logout" href="../login.html">خروج</a>
+    </header>
+
+    <section class="coop-page-intro products-intro">
+      <div>
+        <p class="coop-eyebrow">فضاء التعاونية · وضع تجريبي</p>
+        <h1>المنتوجات</h1>
+        <p>نظّم معلومات المنتوجات والكميات والتوفر.</p>
+      </div>
+      <a class="coop-primary-link" href="#add-product"><span aria-hidden="true">＋</span> إضافة منتوج</a>
+    </section>
+
+    <p class="coop-demo-note">بيانات تجريبية للعرض فقط. أزرار التعديل والحذف توضح شكل الواجهة، ولا تحفظ تغييرات.</p>
+
+    <section class="products-section" aria-labelledby="products-title">
+      <div class="section-heading-row">
+        <div><p class="coop-eyebrow">مخزون التعاونية</p><h2 id="products-title">لائحة المنتوجات <span class="products-count">4</span></h2></div>
+        <a class="back-dashboard-link" href="dashboard.html">العودة للوحة التحكم</a>
+      </div>
+      <div class="table-scroll products-scroll">
+        <table class="coop-table products-table">
+          <thead>
+            <tr><th>الصورة</th><th>اسم المنتوج</th><th>الثمن</th><th>الكمية</th><th>التوفر</th><th>تعديل</th><th>حذف</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="الصورة"><span class="product-picture picture-amlou" role="img" aria-label="صورة تجريبية للأملو">🥜</span></td>
+              <td data-label="اسم المنتوج"><strong>أملو بلدي</strong><small>منتوج تجريبي</small></td>
+              <td data-label="الثمن">85 درهم</td><td data-label="الكمية">24</td>
+              <td data-label="التوفر"><span class="availability available">متوفر</span></td>
+              <td data-label="تعديل"><details class="edit-details"><summary>تعديل</summary><div class="edit-popover"><label>اسم المنتوج<input value="أملو بلدي"></label><label>الثمن<input value="85 درهم"></label><button type="button" class="small-save">حفظ تجريبي</button></div></details></td>
+              <td data-label="حذف"><input class="delete-check" type="checkbox" id="delete-amlou"><label class="delete-action" for="delete-amlou">حذف</label></td>
+            </tr>
+            <tr>
+              <td data-label="الصورة"><span class="product-picture picture-honey" role="img" aria-label="صورة تجريبية للعسل">🍯</span></td>
+              <td data-label="اسم المنتوج"><strong>عسل حر</strong><small>منتوج تجريبي</small></td>
+              <td data-label="الثمن">120 درهم</td><td data-label="الكمية">12</td>
+              <td data-label="التوفر"><span class="availability available">متوفر</span></td>
+              <td data-label="تعديل"><details class="edit-details"><summary>تعديل</summary><div class="edit-popover"><label>اسم المنتوج<input value="عسل حر"></label><label>الثمن<input value="120 درهم"></label><button type="button" class="small-save">حفظ تجريبي</button></div></details></td>
+              <td data-label="حذف"><input class="delete-check" type="checkbox" id="delete-honey"><label class="delete-action" for="delete-honey">حذف</label></td>
+            </tr>
+            <tr>
+              <td data-label="الصورة"><span class="product-picture picture-oil" role="img" aria-label="صورة تجريبية لزيت الأركان">🌿</span></td>
+              <td data-label="اسم المنتوج"><strong>زيت أركان</strong><small>منتوج تجريبي</small></td>
+              <td data-label="الثمن">150 درهم</td><td data-label="الكمية">0</td>
+              <td data-label="التوفر"><span class="availability unavailable">غير متوفر</span></td>
+              <td data-label="تعديل"><details class="edit-details"><summary>تعديل</summary><div class="edit-popover"><label>اسم المنتوج<input value="زيت أركان"></label><label>الثمن<input value="150 درهم"></label><button type="button" class="small-save">حفظ تجريبي</button></div></details></td>
+              <td data-label="حذف"><input class="delete-check" type="checkbox" id="delete-oil"><label class="delete-action" for="delete-oil">حذف</label></td>
+            </tr>
+            <tr>
+              <td data-label="الصورة"><span class="product-picture picture-soap" role="img" aria-label="صورة تجريبية للصابون البلدي">🧼</span></td>
+              <td data-label="اسم المنتوج"><strong>صابون بلدي</strong><small>منتوج تجريبي</small></td>
+              <td data-label="الثمن">35 درهم</td><td data-label="الكمية">8</td>
+              <td data-label="التوفر"><span class="availability available">متوفر</span></td>
+              <td data-label="تعديل"><details class="edit-details"><summary>تعديل</summary><div class="edit-popover"><label>اسم المنتوج<input value="صابون بلدي"></label><label>الثمن<input value="35 درهم"></label><button type="button" class="small-save">حفظ تجريبي</button></div></details></td>
+              <td data-label="حذف"><input class="delete-check" type="checkbox" id="delete-soap"><label class="delete-action" for="delete-soap">حذف</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <details class="add-product-panel" id="add-product" open>
+      <summary><span class="add-summary-icon" aria-hidden="true">＋</span><span>إضافة منتوج جديد</span></summary>
+      <form class="add-product-form">
+        <label>اسم المنتوج<input type="text" placeholder="مثال: زيت الزيتون"></label>
+        <label>الثمن (درهم)<input type="number" min="0" placeholder="0"></label>
+        <label>الكمية المتوفرة<input type="number" min="0" placeholder="0"></label>
+        <label>صورة المنتوج<input type="file" accept="image/*"></label>
+        <button class="coop-primary-link" type="button">إضافة تجريبية</button>
+      </form>
+    </details>
+  </main>
+</body>
+</html>

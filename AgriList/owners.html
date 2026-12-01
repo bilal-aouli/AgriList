@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F5C45">
+  <title>أصحاب التعاونيات | Agrilink</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/coop.css">
+</head>
+<body>
+  <main class="coop-login portal-page role-page owners-page">
+    <div class="portal-wrap">
+      <header class="portal-header">
+        <a class="brand" href="index.html" aria-label="Agrilink">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span class="brand-name">Agrilink</span>
+        </a>
+        <div class="page-header-actions">
+          <fieldset class="language-picker">
+            <legend class="visually-hidden">اختار اللغة / Choisir la langue / Choose language</legend>
+            <input type="radio" name="language" id="language-ar" checked><label for="language-ar" lang="ar">ع</label>
+            <input type="radio" name="language" id="language-fr"><label for="language-fr" lang="fr">FR</label>
+            <input type="radio" name="language" id="language-en"><label for="language-en" lang="en">EN</label>
+          </fieldset>
+          <a class="back-home" href="index.html"><span class="copy-ar">الرئيسية</span><span class="copy-fr" lang="fr">Accueil</span><span class="copy-en" lang="en">Home</span></a>
+        </div>
+      </header>
+
+      <section class="role-page-hero">
+        <span class="role-icon role-page-icon" aria-hidden="true">♧</span>
+        <p class="eyebrow"><span class="copy-ar">فضاء أصحاب التعاونيات</span><span class="copy-fr" lang="fr">Espace coopératives</span><span class="copy-en" lang="en">Cooperative owner space</span></p>
+        <h1><span class="copy-ar">خلّي الناس يكتاشفو تعاونيّتك</span><span class="copy-fr" lang="fr">Faites découvrir votre coopérative</span><span class="copy-en" lang="en">Help people discover your cooperative</span></h1>
+        <p><span class="copy-ar">Agrilink كيعرض التعاونيات ومنتوجاتها للزبائن. فهاد المرحلة، فريق الإدارة هو اللي كيسجل التعاونيات.</span><span class="copy-fr" lang="fr">Agrilink présente les coopératives et leurs produits. Pour l’instant, l’équipe ajoute les coopératives.</span><span class="copy-en" lang="en">Agrilink presents cooperatives and their products. For now, the admin team adds them.</span></p>
+      </section>
+
+      <section class="portal-section owner-request-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="copy-ar">الخطوة الحالية</span><span class="copy-fr" lang="fr">Pour le moment</span><span class="copy-en" lang="en">For now</span></p>
+            <h2><span class="copy-ar">طلب إضافة تعاونية</span><span class="copy-fr" lang="fr">Demander l’ajout</span><span class="copy-en" lang="en">Request to be listed</span></h2>
+          </div>
+          <p class="section-note"><span class="copy-ar">عمر المعلومات، ومن بعد فريق Agrilink يتواصل معاكم ويسجل التعاونية. التسجيل الذاتي غادي يتزاد فمرحلة جاية.</span><span class="copy-fr" lang="fr">Partagez vos informations. L’équipe vous contactera et ajoutera la coopérative. L’inscription autonome viendra plus tard.</span><span class="copy-en" lang="en">Share your details. The team will contact you and add the cooperative. Self-registration will come later.</span></p>
+        </div>
+        <form class="request-form owner-request-form" id="request-form">
+          <div class="portal-form-grid">
+            <label class="form-field"><span class="copy-ar">اسم الشخص</span><span class="copy-fr" lang="fr">Votre nom</span><span class="copy-en" lang="en">Your name</span><input name="person" type="text" required maxlength="80"></label>
+            <label class="form-field"><span class="copy-ar">اسم التعاونية</span><span class="copy-fr" lang="fr">Nom de la coopérative</span><span class="copy-en" lang="en">Cooperative name</span><input name="cooperative" type="text" required maxlength="100"></label>
+            <label class="form-field"><span class="copy-ar">المدينة</span><span class="copy-fr" lang="fr">Ville</span><span class="copy-en" lang="en">City</span><input name="city" type="text" required maxlength="80"></label>
+            <label class="form-field"><span class="copy-ar">نوع المنتوجات</span><span class="copy-fr" lang="fr">Type de produits</span><span class="copy-en" lang="en">Product type</span><input name="products" type="text" required maxlength="120" placeholder="مثال: أملو، عسل"></label>
+            <label class="form-field portal-form-wide"><span class="copy-ar">رقم الهاتف أو البريد الإلكتروني</span><span class="copy-fr" lang="fr">Téléphone ou adresse e-mail</span><span class="copy-en" lang="en">Phone number or email</span><input name="contact" type="text" required maxlength="120"></label>
+          </div>
+          <button class="submit-button portal-submit" type="submit"><span class="copy-ar">إرسال الطلب</span><span class="copy-fr" lang="fr">Envoyer la demande</span><span class="copy-en" lang="en">Send request</span></button>
+          <p class="portal-feedback" id="request-feedback" role="status" hidden><span class="copy-ar">شكراً! هاد نموذج تجريبي، ما تصيفطش الطلب للإدارة فعلياً.</span><span class="copy-fr" lang="fr">Merci ! Ce formulaire est une démo ; la demande n’a pas été envoyée.</span><span class="copy-en" lang="en">Thanks! This is a demo form; the request was not sent to the team.</span></p>
+        </form>
+      </section>
+      <footer class="portal-footer"><a href="index.html"><span class="copy-ar">الرجوع للصفحة الرئيسية</span><span class="copy-fr" lang="fr">Retour à l’accueil</span><span class="copy-en" lang="en">Back to home</span></a></footer>
+    </div>
+  </main>
+  <script>
+    document.querySelectorAll('input[name="language"]').forEach((choice) => choice.addEventListener('change', () => {
+      const lang = choice.id === 'language-fr' ? 'fr' : choice.id === 'language-en' ? 'en' : 'ar';
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    }));
+    document.getElementById('request-form').addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (!event.currentTarget.reportValidity()) return;
+      document.getElementById('request-feedback').hidden = false;
+      event.currentTarget.reset();
+    });
+  </script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F5C45">
+  <title>إدارة التعاونيات | Agrilink</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/coop.css">
+</head>
+<body>
+  <main class="coop-login admin-page">
+    <section class="login-card admin-shell">
+      <header class="login-header">
+        <div class="brand" aria-label="Agrilink">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span class="brand-name">Agrilink</span>
+        </div>
+        <div class="admin-header-actions">
+          <fieldset class="language-picker">
+            <legend class="visually-hidden">اختار اللغة / Choisir la langue / Choose language</legend>
+            <input type="radio" name="language" id="language-ar" checked>
+            <label for="language-ar" lang="ar">ع</label>
+            <input type="radio" name="language" id="language-fr">
+            <label for="language-fr" lang="fr">FR</label>
+            <input type="radio" name="language" id="language-en">
+            <label for="language-en" lang="en">EN</label>
+          </fieldset>
+          <a class="logout-link" href="login.html">
+            <span class="copy-ar">خروج</span>
+            <span class="copy-fr" lang="fr">Déconnexion</span>
+            <span class="copy-en" lang="en">Sign out</span>
+          </a>
+        </div>
+      </header>
+
+      <div class="admin-title-row">
+        <div>
+          <p class="eyebrow">
+            <span class="copy-ar">فضاء الإدارة · وضع التجربة</span>
+            <span class="copy-fr" lang="fr">Espace admin · Mode démo</span>
+            <span class="copy-en" lang="en">Admin portal · Demo mode</span>
+          </p>
+          <h1 class="login-title">
+            <span class="copy-ar">التعاونيات</span>
+            <span class="copy-fr" lang="fr">Coopératives</span>
+            <span class="copy-en" lang="en">Cooperatives</span>
+          </h1>
+          <p class="admin-intro">
+            <span class="copy-ar">شوف التعاونيات المسجلة عندكم، وزيد أو عدّل المعلومات ديالها.</span>
+            <span class="copy-fr" lang="fr">Consultez les coopératives et ajoutez ou modifiez leurs informations.</span>
+            <span class="copy-en" lang="en">View cooperatives, and add or update their information.</span>
+          </p>
+        </div>
+        <button class="add-coop-button" id="add-coop-button" type="button">
+          <span aria-hidden="true">＋</span>
+          <span class="copy-ar">إضافة تعاونية</span>
+          <span class="copy-fr" lang="fr">Ajouter</span>
+          <span class="copy-en" lang="en">Add cooperative</span>
+        </button>
+      </div>
+
+      <p class="demo-notice admin-notice">
+        <span class="copy-ar">هاد الصفحة تجريبية: المعلومات كتتحفظ غير فهاد المتصفح، وما كاينش اتصال بقاعدة بيانات.</span>
+        <span class="copy-fr" lang="fr">Démo : les données sont enregistrées uniquement dans ce navigateur, sans base de données.</span>
+        <span class="copy-en" lang="en">Demo: data is saved only in this browser; there is no database connection.</span>
+      </p>
+
+      <div class="list-toolbar">
+        <p class="coop-count" id="coop-count" aria-live="polite"></p>
+      </div>
+
+      <form class="coop-form" id="coop-form" hidden>
+        <div class="form-title-row">
+          <h2 id="form-title">
+            <span class="copy-ar">إضافة تعاونية</span>
+            <span class="copy-fr" lang="fr">Ajouter une coopérative</span>
+            <span class="copy-en" lang="en">Add a cooperative</span>
+          </h2>
+          <button class="form-close" id="cancel-form" type="button" aria-label="إغلاق">×</button>
+        </div>
+        <input type="hidden" id="coop-id">
+        <div class="coop-form-grid">
+          <label class="form-field">
+            <span class="copy-ar">اسم التعاونية *</span>
+            <span class="copy-fr" lang="fr">Nom de la coopérative *</span>
+            <span class="copy-en" lang="en">Cooperative name *</span>
+            <input id="coop-name" name="name" type="text" required maxlength="80">
+          </label>
+          <label class="form-field">
+            <span class="copy-ar">المدينة *</span>
+            <span class="copy-fr" lang="fr">Ville *</span>
+            <span class="copy-en" lang="en">City *</span>
+            <input id="coop-city" name="city" type="text" required maxlength="80">
+          </label>
+          <label class="form-field">
+            <span class="copy-ar">نوع المنتوجات</span>
+            <span class="copy-fr" lang="fr">Type de produits</span>
+            <span class="copy-en" lang="en">Product type</span>
+            <input id="coop-type" name="type" type="text" placeholder="مثال: أملو، عسل، تربية الحيوانات" maxlength="100">
+          </label>
+          <label class="form-field">
+            <span class="copy-ar">الهاتف أو البريد الإلكتروني</span>
+            <span class="copy-fr" lang="fr">Téléphone ou e-mail</span>
+            <span class="copy-en" lang="en">Phone or email</span>
+            <input id="coop-contact" name="contact" type="text" maxlength="120">
+          </label>
+          <label class="form-field form-field-wide">
+            <span class="copy-ar">تعريف قصير بالتعاونية</span>
+            <span class="copy-fr" lang="fr">Présentation courte</span>
+            <span class="copy-en" lang="en">Short description</span>
+            <textarea id="coop-description" name="description" rows="3" maxlength="500"></textarea>
+          </label>
+        </div>
+        <div class="form-actions">
+          <button class="submit-button form-submit" type="submit">
+            <span class="copy-ar">حفظ التعاونية</span>
+            <span class="copy-fr" lang="fr">Enregistrer</span>
+            <span class="copy-en" lang="en">Save cooperative</span>
+          </button>
+          <button class="cancel-button" id="cancel-form-secondary" type="button">
+            <span class="copy-ar">إلغاء</span>
+            <span class="copy-fr" lang="fr">Annuler</span>
+            <span class="copy-en" lang="en">Cancel</span>
+          </button>
+        </div>
+      </form>
+
+      <div class="cooperative-list" id="cooperative-list" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script>
+    const storageKey = 'agrilist-demo-cooperatives';
+    const starterCooperatives = [
+      { id: 'demo-amlou', name: 'تعاونية أملو', city: 'مثال', type: 'أملو', description: 'مثال تجريبي — بدّلوه بمعلومات التعاونية الحقيقية.', contact: '' },
+      { id: 'demo-honey', name: 'تعاونية العسل', city: 'مثال', type: 'العسل', description: 'مثال تجريبي — بدّلوه بمعلومات التعاونية الحقيقية.', contact: '' },
+      { id: 'demo-livestock', name: 'تعاونية تربية الحيوانات', city: 'مثال', type: 'تربية الحيوانات', description: 'مثال تجريبي — بدّلوه بمعلومات التعاونية الحقيقية.', contact: '' }
+    ];
+
+    const form = document.getElementById('coop-form');
+    const list = document.getElementById('cooperative-list');
+    const count = document.getElementById('coop-count');
+    const idInput = document.getElementById('coop-id');
+    const fields = {
+      name: document.getElementById('coop-name'),
+      city: document.getElementById('coop-city'),
+      type: document.getElementById('coop-type'),
+      contact: document.getElementById('coop-contact'),
+      description: document.getElementById('coop-description')
+    };
+
+    let cooperatives;
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey));
+      cooperatives = Array.isArray(saved) ? saved : starterCooperatives;
+    } catch {
+      cooperatives = starterCooperatives;
+    }
+
+    const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (character) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    })[character]);
+
+    const save = () => localStorage.setItem(storageKey, JSON.stringify(cooperatives));
+
+    function renderCooperatives() {
+      const lang = document.documentElement.lang;
+      const countText = lang === 'fr'
+        ? `${cooperatives.length} coopérative(s)`
+        : lang === 'en'
+          ? `${cooperatives.length} cooperative(s)`
+          : `${cooperatives.length} تعاونية`;
+      count.textContent = countText;
+
+      if (!cooperatives.length) {
+        list.innerHTML = `<p class="empty-state">${lang === 'fr' ? 'Aucune coopérative pour le moment.' : lang === 'en' ? 'No cooperatives yet.' : 'مازال ما تسجلات حتى تعاونية.'}</p>`;
+        return;
+      }
+
+      list.innerHTML = cooperatives.map((coop) => `
+        <article class="cooperative-card">
+          <div class="coop-card-top">
+            <span class="coop-avatar" aria-hidden="true">${escapeHtml((coop.name || 'ت').trim().charAt(0))}</span>
+            <div class="coop-card-heading">
+              <h2>${escapeHtml(coop.name)}</h2>
+              <p class="coop-city"><span aria-hidden="true">⌖</span> ${escapeHtml(coop.city)}</p>
+            </div>
+            <div class="coop-actions">
+              <button class="icon-button edit-button" type="button" data-edit="${escapeHtml(coop.id)}" aria-label="تعديل ${escapeHtml(coop.name)}">✎</button>
+              <button class="icon-button delete-button" type="button" data-delete="${escapeHtml(coop.id)}" aria-label="حذف ${escapeHtml(coop.name)}">×</button>
+            </div>
+          </div>
+          ${coop.type ? `<p class="coop-type">${escapeHtml(coop.type)}</p>` : ''}
+          ${coop.description ? `<p class="coop-description">${escapeHtml(coop.description)}</p>` : ''}
+          ${coop.contact ? `<p class="coop-contact">${escapeHtml(coop.contact)}</p>` : ''}
+        </article>
+      `).join('');
+    }
+
+    function closeForm() {
+      form.hidden = true;
+      form.reset();
+      idInput.value = '';
+    }
+
+    function openForm(coop) {
+      form.hidden = false;
+      form.reset();
+      idInput.value = coop?.id ?? '';
+      Object.entries(fields).forEach(([key, input]) => { input.value = coop?.[key] ?? ''; });
+      document.getElementById('form-title').dataset.editing = coop ? 'true' : 'false';
+      form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      fields.name.focus();
+    }
+
+    document.getElementById('add-coop-button').addEventListener('click', () => openForm());
+    document.getElementById('cancel-form').addEventListener('click', closeForm);
+    document.getElementById('cancel-form-secondary').addEventListener('click', closeForm);
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+      const coop = Object.fromEntries(Object.entries(fields).map(([key, input]) => [key, input.value.trim()]));
+      const existingIndex = cooperatives.findIndex((item) => item.id === idInput.value);
+      if (existingIndex >= 0) {
+        cooperatives[existingIndex] = { ...cooperatives[existingIndex], ...coop };
+      } else {
+        cooperatives.unshift({ id: crypto.randomUUID ? crypto.randomUUID() : String(Date.now()), ...coop });
+      }
+      save();
+      renderCooperatives();
+      closeForm();
+    });
+
+    list.addEventListener('click', (event) => {
+      const editId = event.target.closest('[data-edit]')?.dataset.edit;
+      const deleteId = event.target.closest('[data-delete]')?.dataset.delete;
+      if (editId) {
+        const coop = cooperatives.find((item) => item.id === editId);
+        if (coop) openForm(coop);
+      }
+      if (deleteId) {
+        cooperatives = cooperatives.filter((item) => item.id !== deleteId);
+        save();
+        renderCooperatives();
+      }
+    });
+
+    document.querySelectorAll('input[name="language"]').forEach((choice) => {
+      choice.addEventListener('change', () => {
+        const lang = choice.id === 'language-fr' ? 'fr' : choice.id === 'language-en' ? 'en' : 'ar';
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        renderCooperatives();
+      });
+    });
+
+    renderCooperatives();
+  </script>
+</body>
+</html>
+
+
+

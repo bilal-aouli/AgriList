@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F5C45">
+  <title>اكتشف التعاونيات | Agrilink</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/coop.css">
+</head>
+<body>
+  <main class="coop-login portal-page role-page customer-page">
+    <div class="portal-wrap">
+      <header class="portal-header">
+        <a class="brand" href="index.html" aria-label="Agrilink"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name">Agrilink</span></a>
+        <div class="page-header-actions">
+          <fieldset class="language-picker">
+            <legend class="visually-hidden">اختار اللغة / Choisir la langue / Choose language</legend>
+            <input type="radio" name="language" id="language-ar" checked><label for="language-ar" lang="ar">ع</label>
+            <input type="radio" name="language" id="language-fr"><label for="language-fr" lang="fr">FR</label>
+            <input type="radio" name="language" id="language-en"><label for="language-en" lang="en">EN</label>
+          </fieldset>
+          <a class="back-home" href="index.html"><span class="copy-ar">الرئيسية</span><span class="copy-fr" lang="fr">Accueil</span><span class="copy-en" lang="en">Home</span></a>
+        </div>
+      </header>
+      <section class="role-page-hero customer-hero">
+        <span class="role-icon role-page-icon" aria-hidden="true">⌕</span>
+        <p class="eyebrow"><span class="copy-ar">فضاء الزبائن</span><span class="copy-fr" lang="fr">Espace clients</span><span class="copy-en" lang="en">Customer space</span></p>
+        <h1><span class="copy-ar">اكتشف منتوجات التعاونيات</span><span class="copy-fr" lang="fr">Découvrez les produits des coopératives</span><span class="copy-en" lang="en">Discover cooperative products</span></h1>
+        <p><span class="copy-ar">تصفح التعاونيات المحلية، قلب بالاسم أو المدينة أو نوع المنتوج، وتواصل معها مباشرة.</span><span class="copy-fr" lang="fr">Parcourez les coopératives locales, recherchez par nom, ville ou produit et contactez-les directement.</span><span class="copy-en" lang="en">Browse local cooperatives, search by name, city or product, and contact them directly.</span></p>
+      </section>
+      <section class="portal-section customer-section customer-page-list">
+        <div class="section-heading customer-heading">
+          <div><p class="eyebrow"><span class="copy-ar">منتوجات محلية</span><span class="copy-fr" lang="fr">Produits locaux</span><span class="copy-en" lang="en">Local products</span></p><h2><span class="copy-ar">التعاونيات المتاحة</span><span class="copy-fr" lang="fr">Coopératives disponibles</span><span class="copy-en" lang="en">Available cooperatives</span></h2></div>
+          <label class="search-box"><span class="visually-hidden"><span class="copy-ar">بحث</span><span class="copy-fr" lang="fr">Recherche</span><span class="copy-en" lang="en">Search</span></span><span aria-hidden="true">⌕</span><input id="coop-search" type="search" placeholder="اسم، مدينة، أو منتوج…"></label>
+        </div>
+        <div class="public-coop-grid" id="public-coop-grid"></div>
+        <p class="empty-state" id="no-results" hidden><span class="copy-ar">ما لقيناش تعاونيات بهاد البحث.</span><span class="copy-fr" lang="fr">Aucune coopérative trouvée.</span><span class="copy-en" lang="en">No cooperatives found.</span></p>
+        <p class="customer-note"><span class="copy-ar">الطلبات من الموقع مازال ما مفعّلاش؛ تواصل مباشرة مع التعاونية لمعرفة التفاصيل.</span><span class="copy-fr" lang="fr">Les commandes en ligne ne sont pas encore disponibles ; contactez directement la coopérative.</span><span class="copy-en" lang="en">Online orders are not available yet; contact the cooperative directly for details.</span></p>
+      </section>
+      <footer class="portal-footer"><a href="index.html"><span class="copy-ar">الرجوع للصفحة الرئيسية</span><span class="copy-fr" lang="fr">Retour à l’accueil</span><span class="copy-en" lang="en">Back to home</span></a></footer>
+    </div>
+  </main>
+  <script>
+    const demoKey = 'agrilist-demo-cooperatives';
+    const examples = [
+      { id: 'demo-amlou', name: 'تعاونية أملو', city: 'المدينة', type: 'أملو', description: 'مثال تجريبي — عوّضوه بمعلومات التعاونية الحقيقية.' },
+      { id: 'demo-honey', name: 'تعاونية العسل', city: 'المدينة', type: 'العسل', description: 'مثال تجريبي — عوّضوه بمعلومات التعاونية الحقيقية.' },
+      { id: 'demo-livestock', name: 'تعاونية تربية الحيوانات', city: 'المدينة', type: 'تربية الحيوانات', description: 'مثال تجريبي — عوّضوه بمعلومات التعاونية الحقيقية.' }
+    ];
+    const grid = document.getElementById('public-coop-grid');
+    const search = document.getElementById('coop-search');
+    const noResults = document.getElementById('no-results');
+    let cooperatives = examples;
+    try {
+      const stored = localStorage.getItem(demoKey);
+      if (stored !== null) {
+        const parsed = JSON.parse(stored);
+        if (Array.isArray(parsed)) cooperatives = parsed;
+      }
+    } catch { /* Keep the example cards if browser storage is unavailable. */ }
+
+    cooperatives.forEach((coop) => {
+      const card = document.createElement('article');
+      card.className = 'public-coop-card';
+      card.dataset.search = [coop.name, coop.city, coop.type].filter(Boolean).join(' ');
+      const art = document.createElement('div');
+      art.className = 'public-coop-art';
+      art.setAttribute('aria-hidden', 'true');
+      const category = String(coop.type || '').toLocaleLowerCase();
+      if (category.includes('عسل') || category.includes('honey')) art.classList.add('art-honey');
+      else if (category.includes('حيوان') || category.includes('مواشي') || category.includes('animal') || category.includes('livestock')) art.classList.add('art-livestock');
+      art.textContent = String(coop.name || 'ت').trim().charAt(0);
+      const content = document.createElement('div');
+      content.className = 'public-coop-content';
+      if (coop.type) { const type = document.createElement('span'); type.className = 'coop-type'; type.textContent = coop.type; content.append(type); }
+      const heading = document.createElement('h3'); heading.textContent = coop.name || '';
+      const city = document.createElement('p'); city.className = 'coop-city'; city.textContent = coop.city || '';
+      content.append(heading, city);
+      if (coop.description) { const description = document.createElement('p'); description.className = 'coop-description'; description.textContent = coop.description; content.append(description); }
+      if (coop.contact) { const contact = document.createElement('p'); contact.className = 'coop-contact'; contact.textContent = coop.contact; content.append(contact); }
+      card.append(art, content);
+      grid.append(card);
+    });
+
+    function filterCooperatives() {
+      const query = search.value.trim().toLocaleLowerCase();
+      let visible = 0;
+      grid.querySelectorAll('.public-coop-card').forEach((card) => {
+        const matches = card.dataset.search.toLocaleLowerCase().includes(query);
+        card.hidden = !matches;
+        if (matches) visible++;
+      });
+      noResults.hidden = visible > 0;
+    }
+    search.addEventListener('input', filterCooperatives);
+    filterCooperatives();
+    document.querySelectorAll('input[name="language"]').forEach((choice) => choice.addEventListener('change', () => {
+      const lang = choice.id === 'language-fr' ? 'fr' : choice.id === 'language-en' ? 'en' : 'ar';
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    }));
+  </script>
+</body>
+</html>
+
+
+

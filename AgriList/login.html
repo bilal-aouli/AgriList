@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F5C45">
+  <title>تسجيل الدخول | Agrilink</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/coop.css">
+</head>
+<body>
+  <main class="coop-login" aria-labelledby="page-title">
+    <section class="login-card">
+      <header class="login-header">
+        <a class="brand" href="index.html" aria-label="Agrilink">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span class="brand-name">Agrilink</span>
+        </a>
+        <fieldset class="language-picker">
+          <legend class="visually-hidden">اختار اللغة / Choisir la langue / Choose language</legend>
+          <input type="radio" name="language" id="language-ar" checked><label for="language-ar" lang="ar">ع</label>
+          <input type="radio" name="language" id="language-fr"><label for="language-fr" lang="fr">FR</label>
+          <input type="radio" name="language" id="language-en"><label for="language-en" lang="en">EN</label>
+        </fieldset>
+      </header>
+
+      <div class="welcome-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <path d="M39.5 8.5C24 8.5 12 13.1 12 25.2c0 6.2 4.4 10.3 10 10.3 12.2 0 17.5-12.6 17.5-27Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M8 40c5.4-9.8 13-15.5 23-20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <p class="eyebrow"><span class="copy-ar">فضاء التعاونية</span><span class="copy-fr" lang="fr">Espace coopérative</span><span class="copy-en" lang="en">Cooperative space</span></p>
+      <h1 id="page-title" class="login-title"><span class="copy-ar">تسجيل الدخول</span><span class="copy-fr" lang="fr">Connexion</span><span class="copy-en" lang="en">Sign in</span></h1>
+      <p class="login-subtitle"><span class="copy-ar">مرحباً بك في Agrilink</span><span class="copy-fr" lang="fr">Bienvenue sur Agrilink</span><span class="copy-en" lang="en">Welcome to Agrilink</span></p>
+      <p class="demo-notice login-demo-notice"><span class="copy-ar">تجربة فقط: أي بريد صحيح وكلمة مرور غير فارغة تفتح لوحة تجريبية.</span><span class="copy-fr" lang="fr">Démo : une adresse valide et un mot de passe ouvrent le tableau de bord de démonstration.</span><span class="copy-en" lang="en">Demo only: any valid email and a non-empty password open the demo dashboard.</span></p>
+
+      <form class="login-form" action="coop/dashboard.html" method="get">
+        <div class="form-field">
+          <label for="email"><span class="copy-ar">البريد الإلكتروني</span><span class="copy-fr" lang="fr">Adresse e-mail</span><span class="copy-en" lang="en">Email address</span></label>
+          <input id="email" type="email" autocomplete="username" placeholder="name@example.com" required>
+        </div>
+        <div class="form-field">
+          <label for="password"><span class="copy-ar">كلمة المرور</span><span class="copy-fr" lang="fr">Mot de passe</span><span class="copy-en" lang="en">Password</span></label>
+          <input id="password" type="password" autocomplete="current-password" placeholder="••••••••" required>
+        </div>
+        <button class="submit-button" type="submit"><span class="copy-ar">متابعة</span><span class="copy-fr" lang="fr">Continuer</span><span class="copy-en" lang="en">Continue</span><span class="button-arrow" aria-hidden="true">←</span></button>
+      </form>
+
+      <p class="signup-prompt"><span class="copy-ar">بغيتي تعاونيتك تكون معنا؟</span><span class="copy-fr" lang="fr">Vous souhaitez rejoindre Agrilink ?</span><span class="copy-en" lang="en">Want your cooperative to join us?</span></p>
+      <a class="signup-link" href="owners.html"><span class="copy-ar">طلب إضافة تعاونية</span><span class="copy-fr" lang="fr">Demander l’ajout d’une coopérative</span><span class="copy-en" lang="en">Request to add a cooperative</span><span aria-hidden="true">↗</span></a>
+
+      <footer class="login-footer"><span class="copy-ar">منتوجات محلية، من تعاونيات قريبة منك.</span><span class="copy-fr" lang="fr">Des produits locaux, issus de coopératives près de vous.</span><span class="copy-en" lang="en">Local products from cooperatives near you.</span></footer>
+    </section>
+  </main>
+</body>
+</html>
