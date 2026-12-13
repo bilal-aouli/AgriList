@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تسجيل تعاونية - AgriList</title>
+  
+  <link rel="stylesheet" href="catalog.css">
+</head>
+<body>
+
+  <main class="register-page">
+    <h1 class="register-title">تسجيل تعاونية فـ AgriLink</h1>
+    <p class="register-intro">بعد المراجعة غادي نتواصلو معاك فأقرب وقت.</p>
+
+    <div class="card register-card">
+      <form class="register-form" id="register-form">
+
+        <label for="coop-name">سمية التعاونية</label>
+        <input type="text" id="coop-name" name="coop_name" required>
+
+        <label for="coop-manager">سمية المسؤول</label>
+        <input type="text" id="coop-manager" name="coop_manager" required>
+
+        <label for="coop-phone">الهاتف</label>
+        <input type="tel" id="coop-phone" name="coop_phone" dir="ltr">
+
+        <label for="coop-email">البريد الإلكتروني</label>
+        <input type="email" id="coop-email" name="coop_email" dir="ltr">
+
+        <label for="coop-city">المدينة</label>
+        <input type="text" id="coop-city" name="coop_city" list="cities-list" autocomplete="off" placeholder="كتب سمية المدينة...">
+        <datalist id="cities-list">
+          <option value="أكادير" label="Agadir"></option>
+          <option value="أورير" label="Aourir"></option>
+          <option value="تغازوت" label="Taghazout"></option>
+          <option value="تامراغت" label="Tamraght"></option>
+          <option value="أنزا" label="Anza"></option>
+          <option value="تيكيوين" label="Tikiouine"></option>
+          <option value="إنزكان" label="Inezgane"></option>
+          <option value="آيت ملول" label="Ait Melloul"></option>
+          <option value="الدشيرة الجهادية" label="Dcheira El Jihadia"></option>
+          <option value="القليعة" label="El Qliaa"></option>
+          <option value="تمسية" label="Temsia"></option>
+          <option value="الدراركة" label="Drarga"></option>
+          <option value="اشتوكة آيت باها" label="Chtouka Ait Baha"></option>
+          <option value="بيوكرى" label="Biougra"></option>
+          <option value="آيت باها" label="Ait Baha"></option>
+          <option value="بلفاع" label="Belfaa"></option>
+          <option value="سيدي بيبي" label="Sidi Bibi"></option>
+          <option value="آيت عميرة" label="Ait Amira"></option>
+          <option value="ماسة" label="Massa"></option>
+          <option value="تارودانت" label="Taroudant"></option>
+          <option value="أولاد تايمة" label="Oulad Teima"></option>
+          <option value="تالوين" label="Taliouine"></option>
+          <option value="أولوز" label="Aoulouz"></option>
+          <option value="أولاد برحيل" label="Oulad Berhil"></option>
+          <option value="إيغرم" label="Igherm"></option>
+          <option value="آيت إعزا" label="Ait Iaaza"></option>
+          <option value="فريجة" label="Freija"></option>
+          <option value="تيزنيت" label="Tiznit"></option>
+          <option value="تافراوت" label="Tafraout"></option>
+          <option value="مير اللفت" label="Mirleft"></option>
+          <option value="أنزي" label="Anzi"></option>
+          <option value="أكلو" label="Aglou"></option>
+          <option value="الأخصاص" label="Lakhsas"></option>
+          <option value="طاطا" label="Tata"></option>
+          <option value="أقا" label="Akka"></option>
+          <option value="فم زكيد" label="Foum Zguid"></option>
+          <option value="فم الحصن" label="Foum El Hisn"></option>
+          <option value="تيسنت" label="Tissint"></option>
+        </datalist>
+
+        <fieldset class="register-activities" id="activities">
+          <legend>نوع النشاط</legend>
+
+          <p class="activities-hint" id="activities-hint">كتب سمية المدينة أولا باش تبانو الأنشطة.</p>
+
+          <div class="activity-options" id="activity-options" hidden>
+
+          <details class="activity-group">
+            <summary>الفلاحة والمنتجات المحلية</summary>
+            <div class="activity-items">
+              <div class="check-row">
+                <input type="checkbox" id="activity-agri-1" name="activity" value="activity-agri-1">
+                <label for="activity-agri-1">الأركان</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-agri-2" name="activity" value="activity-agri-2">
+                <label for="activity-agri-2">الزعفران</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-agri-3" name="activity" value="activity-agri-3">
+                <label for="activity-agri-3">العسل</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-agri-4" name="activity" value="activity-agri-4">
+                <label for="activity-agri-4">أملو</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-agri-5" name="activity" value="activity-agri-5">
+                <label for="activity-agri-5">زيت الزيتون</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-agri-6" name="activity" value="activity-agri-6">
+                <label for="activity-agri-6">التمور</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-agri-7" name="activity" value="activity-agri-7">
+                <label for="activity-agri-7">الفواكه والخضر</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-agri-8" name="activity" value="activity-agri-8">
+                <label for="activity-agri-8">الصبار والهندية</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-agri-9" name="activity" value="activity-agri-9">
+                <label for="activity-agri-9">النباتات العطرية والطبية</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-agri-10" name="activity" value="activity-agri-10">
+                <label for="activity-agri-10">الحناء</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-agri-11" name="activity" value="activity-agri-11">
+                <label for="activity-agri-11">الكسكس والحبوب</label>
+              </div>
+            </div>
+          </details>
+
+          <details class="activity-group">
+            <summary>تربية الماشية والدواجن</summary>
+            <div class="activity-items">
+              <div class="check-row">
+                <input type="checkbox" id="activity-livestock-1" name="activity" value="activity-livestock-1">
+                <label for="activity-livestock-1">الأبقار والحليب ومشتقاته</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-livestock-2" name="activity" value="activity-livestock-2">
+                <label for="activity-livestock-2">الماعز والأغنام</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-livestock-3" name="activity" value="activity-livestock-3">
+                <label for="activity-livestock-3">الدجاج والبيض</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-livestock-4" name="activity" value="activity-livestock-4">
+                <label for="activity-livestock-4">النحل</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-livestock-5" name="activity" value="activity-livestock-5">
+                <label for="activity-livestock-5">الخيول</label>
+              </div>
+            </div>
+          </details>
+
+          <details class="activity-group">
+            <summary>الصناعة والخدمات</summary>
+            <div class="activity-items">
+              <div class="check-row">
+                <input type="checkbox" id="activity-craft-1" name="activity" value="activity-craft-1">
+                <label for="activity-craft-1">الصناعة التقليدية</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-craft-2" name="activity" value="activity-craft-2">
+                <label for="activity-craft-2">الخياطة والتطريز</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-craft-3" name="activity" value="activity-craft-3">
+                <label for="activity-craft-3">السياحة القروية</label>
+              </div>
+              <div class="check-row">
+                <input type="checkbox" id="activity-craft-4" name="activity" value="activity-craft-4">
+                <label for="activity-craft-4">الصيد البحري</label>
+              </div>
+            </div>
+          </details>
+
+          <div class="check-row">
+            <input type="checkbox" id="activity-other" name="activity" value="other">
+            <label for="activity-other">أخرى (وضّح فوصف التعاونية)</label>
+          </div>
+          </div>
+        </fieldset>
+
+        <label for="coop-description">وصف التعاونية</label>
+        <textarea id="coop-description" name="coop_description" rows="5"></textarea>
+
+        <button type="button" class="btn">إرسال الطلب</button>
+      </form>
+    </div>
+  </main>
+<script>
+    var city = document.getElementById('coop-city');
+    var options = document.getElementById('activity-options');
+    var hint = document.getElementById('activities-hint');
+
+    // كيبان نوع النشاط من وقت كتكتب شي حرف فالمدينة
+    function sync() {
+      var chosen = city.value.trim() !== '';
+      options.hidden = !chosen;
+      hint.hidden = chosen;
+    }
+    city.addEventListener('input', sync);
+    city.addEventListener('change', sync);
+  </script>
+</body>
+</html>
