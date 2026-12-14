@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agrilink — Espace Coopérative & Produits</title>
+  <link rel="icon" type="image/png" href="../images/logo-agrilink.png">
+  <link rel="stylesheet" href="../css/coop.css">
+</head>
+<body>
+
+  <!-- شريط التنقل العلوي -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#auth-section" class="brand-box">
+        <img src="../images/agrilink-logo.png" alt="AgriLink" class="brand-mark">
+      </a><div class="language-switch" role="group" aria-label="Language"><button type="button" class="language-btn active" data-lang="fr" aria-pressed="true">FR</button><button type="button" class="language-btn" data-lang="en" aria-pressed="false">EN</button><button type="button" class="language-btn" data-lang="ar" aria-pressed="false">عربي</button></div>
+      <nav class="nav-tabs" aria-label="Main navigation" data-i18n-aria="navLabel">
+        <button type="button" class="nav-btn active" data-target="auth-section" data-i18n="navAuth">Connexion / Compte</button>
+        <button type="button" class="nav-btn" data-target="coop-section" data-i18n="navCoop">La Coopérative</button>
+        <button type="button" id="logout-btn" class="nav-btn logout-btn" hidden></button>
+        <a href="../index.html" class="nav-btn">← Site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+
+    <!-- 1. صفحة تسجيل الدخول وإنشاء حساب للتعاونية -->
+    <section id="auth-section" class="view-section active">
+      <div class="auth-card">
+        <div class="auth-header">
+          <img src="../images/agrilink-logo.png" alt="Logo Agrilink" class="auth-logo">
+          <h1>Espace Coopérative</h1>
+          <p>Connectez-vous ou créez un compte pour accéder à votre coopérative et ses produits.</p>
+        </div>
+
+        <div class="mode-switch">
+          <button type="button" id="tab-login" class="mode-btn active">Se connecter</button>
+          <button type="button" id="tab-register" class="mode-btn">Créer un compte</button>
+        </div>
+
+        <!-- نموذج تسجيل الدخول -->
+        <form id="login-form" class="form-panel active">
+          <div class="field">
+            <label for="login-email">Adresse e-mail</label>
+          <input type="email" id="login-email" placeholder="contact@cooperative.ma" required>
+          </div>
+
+          <div class="field">
+            <label for="login-password">Mot de passe</label>
+            <input type="password" id="login-password" placeholder="••••••••" required>
+          </div>
+
+          <button type="submit" class="btn-primary full-width">Se connecter</button>
+        </form>
+
+        <!-- نموذج إنشاء حساب تعاونية -->
+        <form id="register-form" class="form-panel">
+          <div class="field">
+            <label for="coop-name-input">Nom de la coopérative</label>
+            <input type="text" id="coop-name-input" placeholder="Ex: Coopérative Atlas" required>
+          </div>
+
+          <div class="field">
+            <label for="coop-region-input">Localisation / Région</label>
+            <input type="text" id="coop-region-input" placeholder="Ex: Belfaa, Chtouka Aït Baha" required>
+          </div>
+
+          <div class="field">
+            <label for="register-phone" data-i18n-new="phoneLabel">WhatsApp (facultatif)</label>
+            <input type="tel" id="register-phone" placeholder="06 00 00 00 00" dir="ltr">
+          </div>
+
+          <div class="field">
+            <label for="register-email">E-mail professionnel</label>
+            <input type="email" id="register-email" placeholder="cooperative@exemple.ma" required>
+          </div>
+
+          <div class="field">
+            <label for="register-password">Créer un mot de passe</label>
+            <input type="password" id="register-password" placeholder="Au moins 6 caractères" required>
+          </div>
+
+          <button type="submit" class="btn-primary full-width">Créer le compte coopérative</button>
+        </form>
+
+        <p id="access-note" class="access-note">Connectez-vous pour accéder à votre coopérative et à ses produits.</p>
+        <div id="auth-feedback" class="feedback-box" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 2. صفحة التعاونية -->
+    <section id="coop-section" class="view-section">
+      <div class="coop-banner">
+        <div class="coop-profile">
+          <img src="../images/agrilink-logo.png" alt="Logo Agrilink" class="coop-avatar">
+          <div>
+            <span class="tag-pill">Coopérative partenaire</span>
+            <h2 id="coop-display-name">Votre coopérative</h2>
+            <p id="coop-display-location" class="muted">Région et savoir-faire local</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="coop-bio">
+        Présentez ici l'histoire de votre coopérative, ses produits agricoles et son savoir-faire du terroir.
+      </p>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-label">Produits au catalogue</span>
+          <strong id="stat-total" class="stat-value">0</strong>
+        </div>
+      </div>
+    
+      <div class="coop-product-actions" aria-label="Product workspace">
+        <button type="button" class="coop-action-card" data-open-products>
+          <span class="coop-action-icon" aria-hidden="true">▤</span><span class="coop-action-copy"><strong data-i18n="navProducts">Liste des produits</strong><small data-i18n="openProductListHint">Consultez, modifiez ou supprimez les produits.</small></span><span class="coop-action-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button type="button" class="coop-action-card" data-open-add>
+          <span class="coop-action-icon action-icon-amber" aria-hidden="true">＋</span><span class="coop-action-copy"><strong data-i18n="navAddProduct">Ajouter un produit</strong><small data-i18n="openAddProductHint">Ajoutez un produit, son prix, ses détails et une photo.</small></span><span class="coop-action-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div></section>
+
+    <!-- 3. قائمة المنتجات: التعديل والحذف -->
+    <section id="products-section" class="view-section">
+      <div class="section-top">
+        <div>
+          <h2>Liste des produits</h2>
+          <p class="muted">Ajoutez, modifiez ou supprimez les produits de la coopérative.</p>
+        </div>
+
+        <button type="button" class="btn-secondary section-back" data-go-coop data-i18n="navCoop">La Coopérative</button>
+        <div class="filters">
+          <input type="search" id="search-product" placeholder="Rechercher un produit...">
+          <select id="filter-category">
+            <option value="all">Toutes les catégories</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Actions available from the add-product page -->
+
+
+      <div id="products-grid" class="products-grid"></div>
+    </section>
+
+
+    
+
+    <section id="add-product-section" class="view-section add-product-section">
+      <div class="section-top add-product-heading">
+        <div><h2 data-i18n="addProductTitle">Ajouter un produit</h2><p class="muted" data-i18n="addProductHelp">Renseignez les informations du produit à ajouter au catalogue.</p></div>
+      </div>
+      <button type="button" class="btn-secondary section-back" data-go-coop data-i18n="navCoop">La Coopérative</button>
+      <form id="add-product-form" class="add-product-form">
+        <div class="field"><label for="new-prod-name">Nom du produit</label><input type="text" id="new-prod-name" placeholder="Ex. Huile d’argan" required></div>
+        <div class="field"><label for="new-prod-category" data-i18n="category">Catégorie</label><select id="new-prod-category" required></select></div>
+        <div class="field"><label for="new-prod-price">Prix (DH)</label><input type="number" id="new-prod-price" placeholder="Prix (DH)" min="1" required></div>
+        <div class="field"><label for="new-prod-unit">Format / unité</label><input type="text" id="new-prod-unit" placeholder="ex. 1 kg"></div>
+        <div class="field full-span"><label for="new-prod-details" data-i18n="productDetails">Détails du produit</label><textarea id="new-prod-details" rows="4" placeholder="Origine, format, conseils…"></textarea></div>
+        <div class="field full-span"><label for="new-prod-image" data-i18n="productPhoto">Photo du produit (facultative)</label><input type="file" id="new-prod-image" accept="image/*"><small class="field-hint" data-i18n="photoHelp">Ajoutez une photo pour illustrer votre produit.</small><img id="new-image-preview" class="new-image-preview" alt="Aperçu du produit" hidden></div>
+        <div class="add-product-actions full-span"><button type="submit" class="btn-primary" data-i18n="add">Ajouter le produit</button></div>
+      </form>
+      <div id="product-feedback" class="feedback-box" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <div id="product-detail-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card product-detail-modal-card" role="dialog" aria-modal="true" aria-labelledby="detail-product-title">
+      <div class="product-detail-top"><button type="button" id="close-product-detail" class="modal-close" aria-label="Fermer">&times;</button></div>
+      <div id="detail-product-media" class="detail-product-media"></div>
+      <span id="detail-product-category" class="product-category-badge"></span>
+      <p id="detail-cooperative" class="product-cooperative"></p>
+      <h2 id="detail-product-title"></h2>
+      <p id="detail-product-description" class="detail-product-description"></p>
+      <div class="detail-product-meta"><strong id="detail-product-price"></strong><span id="detail-product-unit"></span></div>
+    </div>
+  </div>
+  <!-- نافذة تعديل المنتج (Modal) -->
+  <div id="edit-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="edit-modal-title">
+      <div class="modal-header">
+        <h3 id="edit-modal-title">Modifier le produit</h3>
+        <button type="button" id="close-modal-btn" class="modal-close" aria-label="Fermer">&times;</button>
+      </div>
+
+      <form id="edit-product-form">
+        <input type="hidden" id="edit-prod-id">
+
+        <div class="field">
+          <label for="edit-prod-name">Nom du produit</label>
+          <input type="text" id="edit-prod-name" required>
+        </div>
+        <div class="field"><label for="edit-prod-details" data-i18n="productDetails">Détails du produit</label><textarea id="edit-prod-details" rows="3"></textarea></div>
+        <div class="field"><label for="edit-prod-unit">Format / unité</label><input type="text" id="edit-prod-unit"></div>
+
+        <div class="field">
+          <label for="edit-prod-category">Catégorie</label>
+          <select id="edit-prod-category" required></select>
+        </div>
+        <div class="field"><label for="edit-prod-price">Prix (DH)</label><input type="number" id="edit-prod-price" min="0" required></div>
+
+        <div class="modal-actions">
+          <button type="button" id="cancel-edit-btn" class="btn-cancel">Annuler</button>
+          <button type="submit" class="btn-primary">Enregistrer</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/coop.js"></script>
+</body>
+</html>
