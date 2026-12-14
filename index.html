@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriLink — Accueil | Produits des coopératives de Souss-Massa</title>
+  <meta name="description" content="AgriLink relie les consommateurs aux coopératives de Souss-Massa. Découvrez miel, amlou, huile d'argan et produits du terroir." />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="icon" type="image/png" href="images/logo-agrilink.png" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body class="home">
+  <header class="site-header">
+    <a href="index.html" class="logo-box"><img src="images/logo-agrilink.png" alt="AgriLink"></a>
+    <nav><a href="index.html" class="active">Accueil</a><a href="about.html">À propos</a><a href="#cooperatives">Coopératives</a><a href="produits.html">Produits</a><a href="contact.html">Contact</a></nav>
+    <div class="head-actions">
+      <span class="lang-switch"><button class="lang-btn" data-lang="ar">AR</button><button class="lang-btn active" data-lang="fr">FR</button><button class="lang-btn" data-lang="en">EN</button></span>
+      <a href="coop/espace.html" class="btn-join"><i class="fa-solid fa-user-group"></i> Nous rejoindre</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero hero2" id="accueil">
+      <div class="hero-text">
+        <span class="hero-pill"><i class="fa-solid fa-location-dot"></i> Souss-Massa • Maroc</span>
+        <h1><span class="hl1">Bienvenue chez<svg class="hero-spark" viewBox="0 0 44 44" aria-hidden="true"><path d="M6 8l14 7M22 3l8 15M30 28l12 6" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span><br><span class="hg">Agri</span><span class="ho">Link</span></h1>
+        <p>Découvrez les coopératives et les produits locaux de la région Souss-Massa.</p>
+        <div class="hero-cta">
+          <a href="produits.html" class="btn-join"><i class="fa-solid fa-leaf"></i> Découvrir les produits <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="coop/espace.html" class="btn-ghost btn-coop"><i class="fa-solid fa-user-group"></i> <span>Rejoindre en tant que coopérative</span></a>
+        </div>
+      </div>
+      <div class="hero-visual"><span class="hv-arc" aria-hidden="true"></span><img src="images/hero-home.jpg" alt="Jeune agriculteur de Souss-Massa avec une caisse de miel, amlou et huile d'argan" loading="eager"><div class="hero-badge"><i class="fa-solid fa-leaf"></i><span><b>100%</b>Produits locaux</span></div></div>
+    </section>
+
+    <div class="home-wrap">
+      <!-- COOPÉRATIVES -->
+      <section class="block" id="cooperatives">
+        <div class="block-head">
+          <div>
+            <span class="bar"></span>
+            <h2>Les coopératives à découvrir</h2>
+            <p>Des acteurs locaux engagés pour une agriculture solidaire.</p>
+          </div>
+          <a href="produits.html#coops" class="btn-ghost">Voir toutes les coopératives <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div id="coopsContainer" class="coops-grid"></div>
+      </section>
+
+      <!-- PRODUITS LOCAUX -->
+      <section class="block" id="produits">
+        <div class="block-head">
+          <div>
+            <span class="bar"></span>
+            <h2>Nos produits locaux</h2>
+            <p>Une richesse de produits du terroir, directement des coopératives.</p>
+          </div>
+          <a href="produits.html" class="btn-ghost">Voir tous les produits <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-tile" href="produits.html#k-honey"><img src="images/cat-miel.jpg" alt="Miel" loading="lazy"><span>Miel</span></a>
+          <a class="cat-tile" href="produits.html#k-amlou"><img src="images/cat-amlou.jpg" alt="Amlou" loading="lazy"><span>Amlou</span></a>
+          <a class="cat-tile" href="produits.html#k-oil"><img src="images/cat-argan.jpg" alt="Huile d'argan" loading="lazy"><span>Huile d'argan</span></a>
+          <a class="cat-tile" href="produits.html#k-farm"><img src="images/cat-agricoles.jpg" alt="Produits agricoles" loading="lazy"><span>Produits agricoles</span></a>
+          <a class="cat-tile" href="produits.html#k-farm"><img src="images/cat-volaille.jpg" alt="Volaille" loading="lazy"><span>Volaille</span></a>
+          <a class="cat-tile" href="produits.html#k-farm"><img src="images/cat-elevage.jpg" alt="Élevage" loading="lazy"><span>Élevage</span></a>
+        </div>
+      </section>
+
+      <!-- À PROPOS -->
+      <section class="about-band">
+        <div class="about-blob"><img src="images/about-hero.jpg" alt="Kasbah et palmeraie de Souss-Massa" loading="lazy"></div>
+        <div class="about-copy">
+          <span class="bar"></span>
+          <h3 class="kicker">À propos d'AgriLink</h3>
+          <h2>Une plateforme qui rapproche les producteurs et les consommateurs.</h2>
+          <p>AgriLink est une initiative solidaire qui soutient les coopératives et les petits producteurs de la région Souss-Massa, en leur offrant une vitrine digitale pour valoriser leurs produits.</p>
+          <a href="about.html" class="btn-join">En savoir plus <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="about-stats">
+          <div><i class="fa-solid fa-users"></i><b data-count="coops">+50</b><span>Coopératives</span></div>
+          <div><i class="fa-solid fa-box-open"></i><b>100%</b><span>Produits locaux</span></div>
+          <div><i class="fa-solid fa-location-dot"></i><b>Souss-Massa</b><span>Région</span></div>
+        </div>
+      </section>
+
+      <!-- REJOIGNEZ -->
+      <section class="join-band">
+        <div class="join-left">
+          <span class="bar"></span>
+          <h2>Rejoignez la communauté AgriLink</h2>
+          <p>Vous êtes une coopérative ou vous avez une question ?</p>
+          <div class="join-cta">
+            <a href="coop/espace.html" class="btn-join"><i class="fa-solid fa-user-group"></i> Inscrire ma coopérative</a>
+            <a href="contact.html" class="btn-ghost"><i class="fa-regular fa-envelope"></i> Nous contacter</a>
+          </div>
+        </div>
+        <ul class="join-info">
+          <li><i class="fa-solid fa-location-dot"></i> Agadir, Souss-Massa</li>
+          <li><i class="fa-solid fa-phone"></i> +212 6 12 34 56 78</li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:agrilink@gmail.com">agrilink@gmail.com</a></li>
+        </ul>
+        <div class="join-deco" aria-hidden="true"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="foot-logo"><img src="images/logo-agrilink.png" alt="AgriLink"></a>
+        <p>AgriLink — Le lien entre nos coopératives et notre terroir.</p>
+        <p class="foot-tag">Ensemble pour une économie locale plus forte</p>
+      </div>
+      <div class="foot-col">
+        <h4>Liens rapides</h4>
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="#cooperatives">Coopératives</a>
+        <a href="produits.html">Produits</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="foot-col">
+        <h4>Suivez-nous</h4>
+        <div class="foot-social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="mailto:agrilink@gmail.com"><i class="fa-solid fa-envelope"></i> agrilink@gmail.com</a>
+        <a href="contact.html"><i class="fa-solid fa-phone"></i> +212 6 12 34 56 78</a>
+        <span><i class="fa-solid fa-location-dot"></i> Souss-Massa, Maroc</span>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 AgriLink. Tous droits réservés.</span><span>Souss-Massa, Maroc</span></div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
