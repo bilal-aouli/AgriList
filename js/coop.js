@@ -1,7 +1,7 @@
 const languageCopy = {
-fr:{navLabel:'Navigation principale',navAuth:'Connexion / Compte',navCoop:'La Coopérative',navProducts:'Liste des produits',authTitle:'Espace Coopérative',authIntro:'Connectez-vous ou créez un compte pour accéder à votre coopérative et ses produits.',loginTab:'Se connecter',registerTab:'Créer un compte',email:'Adresse e-mail',password:'Mot de passe',login:'Se connecter',coopName:'Nom de la coopérative',location:'Localisation / Région',businessEmail:'E-mail professionnel',createPassword:'Créer un mot de passe',register:'Créer le compte coopérative',partner:'Coopérative partenaire',yourCoop:'Votre coopérative',localKnowhow:'Région et savoir-faire local',manage:'Gérer les produits',story:'Présentez ici l’histoire de votre coopérative, ses produits agricoles et son savoir-faire du terroir.',catalog:'Produits au catalogue',productList:'Liste des produits',productHelp:'Ajoutez, modifiez ou supprimez les produits de la coopérative.',all:'Toutes les catégories',productName:'Nom du produit (ex. Huile d’argan)',price:'Prix (DH)',add:'Ajouter',editTitle:'Modifier le produit',close:'Fermer',category:'Catégorie',cancel:'Annuler',save:'Enregistrer',none:'Aucun produit trouvé.',edit:'Modifier',delete:'Supprimer',loginSuccess:'Connexion réussie pour',redirect:'Redirection vers l’espace coopérative…',created:'Compte créé pour',loginRequired:'Connectez-vous pour accéder à votre coopérative et ses produits.',logout:'Se déconnecter',navAddProduct:'Ajouter un produit',addProductTitle:'Ajouter un produit',addProductHelp:'Renseignez les informations du produit à ajouter au catalogue.',productNameLabel:'Nom du produit',productDetails:'Détails du produit',productPhoto:'Photo du produit (facultative)',photoHelp:'Ajoutez une photo pour illustrer votre produit.',detailsPlaceholder:'Origine, format, conseils…',openProductListHint:'Consultez, modifiez ou supprimez les produits.',openAddProductHint:'Ajoutez un produit, son prix, ses détails et une photo.',imageHere:'IMAGE ICI',viewDetails:'Voir détails',unit:'Format / unité',unitPlaceholder:'ex. 1 kg',cooperativeFallback:'Votre coopérative',phoneLabel:'WhatsApp (facultatif)'},
-en:{navLabel:'Main navigation',navAuth:'Sign in / Account',navCoop:'Cooperative',navProducts:'Product list',authTitle:'Cooperative space',authIntro:'Sign in or create an account to access your cooperative and its products.',loginTab:'Sign in',registerTab:'Create an account',email:'Email address',password:'Password',login:'Sign in',coopName:'Cooperative name',location:'Location / Region',businessEmail:'Business email',createPassword:'Create a password',register:'Create cooperative account',partner:'Partner cooperative',yourCoop:'Your cooperative',localKnowhow:'Region and local know-how',manage:'Manage products',story:'Tell the story of your cooperative, its agricultural products and local craft.',catalog:'Products in catalog',productList:'Product list',productHelp:'Add, edit or remove cooperative products.',all:'All categories',productName:'Product name (e.g. argan oil)',price:'Price (DH)',add:'Add product',editTitle:'Edit product',close:'Close',category:'Category',cancel:'Cancel',save:'Save changes',none:'No products found.',edit:'Edit',delete:'Delete',loginSuccess:'Signed in as',redirect:'Opening cooperative space…',created:'Account created for',loginRequired:'Sign in to access your cooperative and its products.',logout:'Sign out',navAddProduct:'Add a product',addProductTitle:'Add a product',addProductHelp:'Enter the details for the product you want to add to the catalog.',productNameLabel:'Product name',productDetails:'Product details',productPhoto:'Product photo (optional)',photoHelp:'Add a photo to show your product.',detailsPlaceholder:'Origin, size, storage tips…',openProductListHint:'Browse, edit or remove products.',openAddProductHint:'Add a product with its price, details and a photo.',imageHere:'IMAGE HERE',viewDetails:'View details',unit:'Size / unit',unitPlaceholder:'e.g. 1 kg',cooperativeFallback:'Your cooperative',phoneLabel:'WhatsApp (optional)'},
-ar:{navLabel:'التنقل الرئيسي',navAuth:'الدخول / الحساب',navCoop:'التعاونية',navProducts:'قائمة المنتجات',authTitle:'فضاء التعاونية',authIntro:'سجّل الدخول أو أنشئ حساباً للوصول إلى تعاونيتك ومنتجاتها.',loginTab:'تسجيل الدخول',registerTab:'إنشاء حساب',email:'البريد الإلكتروني',password:'كلمة المرور',login:'دخول',coopName:'اسم التعاونية',location:'الموقع / المنطقة',businessEmail:'البريد الإلكتروني المهني',createPassword:'إنشاء كلمة مرور',register:'إنشاء حساب التعاونية',partner:'تعاونية شريكة',yourCoop:'تعاونيتك',localKnowhow:'المنطقة والخبرة المحلية',manage:'تدبير المنتجات',story:'عرّف بتاريخ تعاونيتك ومنتجاتها الزراعية وحرفتها المحلية.',catalog:'المنتجات في القائمة',productList:'قائمة المنتجات',productHelp:'أضف منتجات التعاونية أو عدّلها أو احذفها.',all:'كل الفئات',productName:'اسم المنتج (مثال: زيت الأركان)',price:'الثمن (درهم)',add:'إضافة',editTitle:'تعديل المنتج',close:'إغلاق',category:'الفئة',cancel:'إلغاء',save:'حفظ التغييرات',none:'لا توجد منتجات.',edit:'تعديل',delete:'حذف',loginSuccess:'تم تسجيل الدخول بـ',redirect:'جارٍ فتح فضاء التعاونية…',created:'تم إنشاء الحساب لـ',loginRequired:'سجّل الدخول للوصول إلى تعاونيتك ومنتجاتها.',logout:'تسجيل الخروج',navAddProduct:'إضافة منتج',addProductTitle:'إضافة منتج',addProductHelp:'أدخل معلومات المنتج الذي تريد إضافته إلى القائمة.',productNameLabel:'اسم المنتج',productDetails:'تفاصيل المنتج',productPhoto:'صورة المنتج (اختيارية)',photoHelp:'أضف صورة لتوضيح شكل المنتج.',detailsPlaceholder:'المصدر، الحجم، طريقة الحفظ…',openProductListHint:'تصفح المنتجات أو عدّلها أو احذفها.',openAddProductHint:'أضف منتجاً مع ثمنه وتفاصيله وصورته.',imageHere:'الصورة هنا',viewDetails:'عرض التفاصيل',unit:'الحجم / الوحدة',unitPlaceholder:'مثال: 1 كغ',cooperativeFallback:'تعاونيتك',phoneLabel:'واتساب (اختياري)'}
+fr:{navLabel:'Navigation principale',navAuth:'Connexion / Compte',navCoop:'La Coopérative',navProducts:'Liste des produits',authTitle:'Espace Coopérative',authIntro:'Connectez-vous ou créez un compte pour accéder à votre coopérative et ses produits.',loginTab:'Se connecter',registerTab:'Créer un compte',email:'Adresse e-mail',password:'Mot de passe',login:'Se connecter',coopName:'Nom de la coopérative',location:'Localisation / Région',businessEmail:'E-mail professionnel',createPassword:'Créer un mot de passe',register:'Créer le compte coopérative',partner:'Coopérative partenaire',yourCoop:'Votre coopérative',localKnowhow:'Région et savoir-faire local',manage:'Gérer les produits',story:'Présentez ici l’histoire de votre coopérative, ses produits agricoles et son savoir-faire du terroir.',catalog:'Produits au catalogue',productList:'Liste des produits',productHelp:'Ajoutez, modifiez ou supprimez les produits de la coopérative.',all:'Toutes les catégories',productName:'Nom du produit (ex. Huile d’argan)',price:'Prix (DH)',add:'Ajouter',editTitle:'Modifier le produit',close:'Fermer',category:'Catégorie',cancel:'Annuler',save:'Enregistrer',none:'Aucun produit trouvé.',edit:'Modifier',delete:'Supprimer',loginSuccess:'Connexion réussie pour',redirect:'Redirection vers l’espace coopérative…',created:'Compte créé pour',loginRequired:'Connectez-vous pour accéder à votre coopérative et ses produits.',logout:'Se déconnecter',navAddProduct:'Ajouter un produit',addProductTitle:'Ajouter un produit',addProductHelp:'Renseignez les informations du produit à ajouter au catalogue.',productNameLabel:'Nom du produit',productDetails:'Détails du produit',productPhoto:'Photo du produit (facultative)',photoHelp:'Ajoutez une photo pour illustrer votre produit.',detailsPlaceholder:'Origine, format, conseils…',openProductListHint:'Consultez, modifiez ou supprimez les produits.',openAddProductHint:'Ajoutez un produit, son prix, ses détails et une photo.',imageHere:'IMAGE ICI',viewDetails:'Voir détails',unit:'Format / unité',unitPlaceholder:'ex. 1 kg',cooperativeFallback:'Votre coopérative',phoneLabel:'WhatsApp (facultatif)',profileEdit:'Modifier le profil',profileEditTitle:'Modifier le profil de la coopérative',profileImage:'Photo de la coopérative (facultative)',profileImageHelp:'Ajoutez une photo pour représenter votre coopérative.',profileSave:'Enregistrer le profil',profileStory:'Présentation de la coopérative',websiteOptional:'Site web (facultatif)',whatsappOptional:'WhatsApp (facultatif)'},
+en:{navLabel:'Main navigation',navAuth:'Sign in / Account',navCoop:'Cooperative',navProducts:'Product list',authTitle:'Cooperative space',authIntro:'Sign in or create an account to access your cooperative and its products.',loginTab:'Sign in',registerTab:'Create an account',email:'Email address',password:'Password',login:'Sign in',coopName:'Cooperative name',location:'Location / Region',businessEmail:'Business email',createPassword:'Create a password',register:'Create cooperative account',partner:'Partner cooperative',yourCoop:'Your cooperative',localKnowhow:'Region and local know-how',manage:'Manage products',story:'Tell the story of your cooperative, its agricultural products and local craft.',catalog:'Products in catalog',productList:'Product list',productHelp:'Add, edit or remove cooperative products.',all:'All categories',productName:'Product name (e.g. argan oil)',price:'Price (DH)',add:'Add product',editTitle:'Edit product',close:'Close',category:'Category',cancel:'Cancel',save:'Save changes',none:'No products found.',edit:'Edit',delete:'Delete',loginSuccess:'Signed in as',redirect:'Opening cooperative space…',created:'Account created for',loginRequired:'Sign in to access your cooperative and its products.',logout:'Sign out',navAddProduct:'Add a product',addProductTitle:'Add a product',addProductHelp:'Enter the details for the product you want to add to the catalog.',productNameLabel:'Product name',productDetails:'Product details',productPhoto:'Product photo (optional)',photoHelp:'Add a photo to show your product.',detailsPlaceholder:'Origin, size, storage tips…',openProductListHint:'Browse, edit or remove products.',openAddProductHint:'Add a product with its price, details and a photo.',imageHere:'IMAGE HERE',viewDetails:'View details',unit:'Size / unit',unitPlaceholder:'e.g. 1 kg',cooperativeFallback:'Your cooperative',phoneLabel:'WhatsApp (optional)',profileEdit:'Edit profile',profileEditTitle:'Edit cooperative profile',profileImage:'Cooperative photo (optional)',profileImageHelp:'Add a photo to represent your cooperative.',profileSave:'Save profile',profileStory:'About the cooperative',websiteOptional:'Website (optional)',whatsappOptional:'WhatsApp (optional)'},
+ar:{navLabel:'التنقل الرئيسي',navAuth:'الدخول / الحساب',navCoop:'التعاونية',navProducts:'قائمة المنتجات',authTitle:'فضاء التعاونية',authIntro:'سجّل الدخول أو أنشئ حساباً للوصول إلى تعاونيتك ومنتجاتها.',loginTab:'تسجيل الدخول',registerTab:'إنشاء حساب',email:'البريد الإلكتروني',password:'كلمة المرور',login:'دخول',coopName:'اسم التعاونية',location:'الموقع / المنطقة',businessEmail:'البريد الإلكتروني المهني',createPassword:'إنشاء كلمة مرور',register:'إنشاء حساب التعاونية',partner:'تعاونية شريكة',yourCoop:'تعاونيتك',localKnowhow:'المنطقة والخبرة المحلية',manage:'تدبير المنتجات',story:'عرّف بتاريخ تعاونيتك ومنتجاتها الزراعية وحرفتها المحلية.',catalog:'المنتجات في القائمة',productList:'قائمة المنتجات',productHelp:'أضف منتجات التعاونية أو عدّلها أو احذفها.',all:'كل الفئات',productName:'اسم المنتج (مثال: زيت الأركان)',price:'الثمن (درهم)',add:'إضافة',editTitle:'تعديل المنتج',close:'إغلاق',category:'الفئة',cancel:'إلغاء',save:'حفظ التغييرات',none:'لا توجد منتجات.',edit:'تعديل',delete:'حذف',loginSuccess:'تم تسجيل الدخول بـ',redirect:'جارٍ فتح فضاء التعاونية…',created:'تم إنشاء الحساب لـ',loginRequired:'سجّل الدخول للوصول إلى تعاونيتك ومنتجاتها.',logout:'تسجيل الخروج',navAddProduct:'إضافة منتج',addProductTitle:'إضافة منتج',addProductHelp:'أدخل معلومات المنتج الذي تريد إضافته إلى القائمة.',productNameLabel:'اسم المنتج',productDetails:'تفاصيل المنتج',productPhoto:'صورة المنتج (اختيارية)',photoHelp:'أضف صورة لتوضيح شكل المنتج.',detailsPlaceholder:'المصدر، الحجم، طريقة الحفظ…',openProductListHint:'تصفح المنتجات أو عدّلها أو احذفها.',openAddProductHint:'أضف منتجاً مع ثمنه وتفاصيله وصورته.',imageHere:'الصورة هنا',viewDetails:'عرض التفاصيل',unit:'الحجم / الوحدة',unitPlaceholder:'مثال: 1 كغ',cooperativeFallback:'تعاونيتك',phoneLabel:'واتساب (اختياري)',profileEdit:'تعديل الملف',profileEditTitle:'تعديل ملف التعاونية',profileImage:'صورة التعاونية (اختيارية)',profileImageHelp:'أضف صورة تمثل تعاونيتك.',profileSave:'حفظ الملف',profileStory:'نبذة عن التعاونية',websiteOptional:'الموقع الإلكتروني (اختياري)',whatsappOptional:'واتساب (اختياري)'}
 };
 let currentLanguage=localStorage.getItem('agrilink-language')||'fr';
 let currentCoop=AgriStore.currentCoop();let hasAccess=!!currentCoop;
@@ -75,6 +75,7 @@ const tabRegister = document.getElementById("tab-register");
 const loginForm = document.getElementById("login-form");
 const registerForm = document.getElementById("register-form");
 const authFeedback = document.getElementById("auth-feedback");
+const cooperativeDirectory = document.getElementById("coop-directory");
 const logoutButton = document.getElementById("logout-btn");
 logoutButton.addEventListener("click", () => { hasAccess = false; AgriStore.logout(); currentCoop = null; updateAuthNavigation(); authFeedback.classList.remove("show"); openSection("auth-section"); });
 
@@ -83,6 +84,7 @@ tabLogin.addEventListener("click", () => {
   tabRegister.classList.remove("active");
   loginForm.classList.add("active");
   registerForm.classList.remove("active");
+  cooperativeDirectory.hidden = true;
   authFeedback.classList.remove("show");
 });
 
@@ -91,6 +93,7 @@ tabRegister.addEventListener("click", () => {
   tabLogin.classList.remove("active");
   registerForm.classList.add("active");
   loginForm.classList.remove("active");
+  cooperativeDirectory.hidden = false;
   authFeedback.classList.remove("show");
 });
 
@@ -104,6 +107,12 @@ function showCoopIdentity() {
   if (!currentCoop) return;
   document.getElementById("coop-display-name").textContent = currentCoop.name;
   document.getElementById("coop-display-location").textContent = currentCoop.region;
+  if (currentCoop.story) document.querySelector(".coop-bio").textContent = currentCoop.story;
+  const avatar = document.getElementById("coop-avatar-image");
+  avatar.onerror = () => { avatar.onerror = null; avatar.src = "../images/agrilink-logo.png"; };
+  avatar.src = currentCoop.image || "../images/agrilink-logo.png";
+  avatar.alt = currentCoop.name;
+  updateCoopContactLinks();
 }
 function enterCoop(coop, message) {
   currentCoop = coop; hasAccess = true; AgriStore.login(coop.id);
@@ -122,7 +131,8 @@ registerForm.addEventListener("submit", (e) => {
   const res = AgriStore.register({
     name: document.getElementById("coop-name-input").value, region: document.getElementById("coop-region-input").value,
     email: document.getElementById("register-email").value, password: document.getElementById("register-password").value,
-    phone: document.getElementById("register-phone").value
+    phone: document.getElementById("register-phone").value,
+    website: document.getElementById("coop-website-input").value
   });
   if (res.error) return showAuth(AUTH_ERRORS[currentLanguage][res.error], false);
   enterCoop(res.coop, languageCopy[currentLanguage].created + " " + res.coop.name + " (" + res.coop.region + ").");
@@ -130,7 +140,8 @@ registerForm.addEventListener("submit", (e) => {
 
 // تحديث إحصائيات صفحة التعاونية
 function updateCoopStats() {
-  document.getElementById("stat-total").textContent = mine().length;}
+  document.getElementById("stat-total").textContent = mine().length;
+}
 
 // العناصر الخاصة بقائمة المنتجات والإضافة والتعديل والحذف
 const productsGrid = document.getElementById("products-grid");
@@ -147,7 +158,8 @@ function openEditModal(produit) {
   document.getElementById("edit-prod-id").value = produit.id;
   document.getElementById("edit-prod-name").value = produit.nom;
   document.getElementById("edit-prod-category").value = produit.categorie;
-  document.getElementById("edit-prod-price").value = produit.prix;  document.getElementById("edit-prod-details").value = produit.details || "";
+  document.getElementById("edit-prod-price").value = produit.prix;
+  document.getElementById("edit-prod-details").value = produit.details || "";
   editModal.classList.add("open");
   editModal.setAttribute("aria-hidden", "false");
 }
@@ -203,7 +215,8 @@ editProductForm.addEventListener("submit", (e) => {
 
   produit.nom = document.getElementById("edit-prod-name").value.trim();
   produit.categorie = document.getElementById("edit-prod-category").value.trim();
-  produit.prix = Number(document.getElementById("edit-prod-price").value);  produit.details = document.getElementById("edit-prod-details").value.trim();
+  produit.prix = Number(document.getElementById("edit-prod-price").value);
+  produit.details = document.getElementById("edit-prod-details").value.trim();
   produit.unite = document.getElementById("edit-prod-unit").value.trim();
   if (!persistProducts()) return;
 
@@ -305,3 +318,108 @@ updateCoopStats();
 updateAuthNavigation();
 applyLanguage(currentLanguage);
 if (hasAccess) { showCoopIdentity(); renderProducts(); openSection("coop-section"); }
+
+/* ============================================
+   PROFIL DE LA COOPÉRATIVE + ANNUAIRE (issus de v2)
+   ============================================ */
+const DIRECTORY_COPY = {"fr": {"title": "Nos coopératives", "intro": "Découvrez les coopératives et leurs produits du terroir.", "website": "Site web", "products": "Produits", "loginHint": "Connectez-vous pour accéder aux produits de votre espace coopérative."}, "en": {"title": "Our cooperatives", "intro": "Meet local cooperatives and discover their regional products.", "website": "Website", "products": "Products", "loginHint": "Sign in to access products in your cooperative space."}, "ar": {"title": "تعاونياتنا", "intro": "اكتشف التعاونيات المحلية ومنتجاتها المجالية.", "website": "الموقع الإلكتروني", "products": "المنتجات", "loginHint": "سجّل الدخول للوصول إلى منتجات فضاء التعاونيات."}};
+const esc = (v) => { const d = document.createElement("div"); d.textContent = v == null ? "" : String(v); return d.innerHTML; };
+const cooperativeDirectoryGrid = document.getElementById("coop-directory-grid");
+
+function updateCoopContactLinks() {
+  const wa = document.getElementById("coop-whatsapp-link"), web = document.getElementById("coop-website-link");
+  const phone = currentCoop && currentCoop.wa ? String(currentCoop.wa).replace(/\D/g, "") : "";
+  if (phone) { wa.href = "https://wa.me/" + phone; wa.textContent = "WhatsApp"; wa.target = "_blank"; wa.rel = "noopener noreferrer"; wa.hidden = false; } else wa.hidden = true;
+  let site = ""; try { site = currentCoop && currentCoop.site ? new URL(currentCoop.site).href : ""; } catch (_) {}
+  if (site) { web.href = site; web.textContent = (DIRECTORY_COPY[currentLanguage] || DIRECTORY_COPY.fr).website; web.target = "_blank"; web.rel = "noopener noreferrer"; web.hidden = false; } else web.hidden = true;
+}
+
+function renderCooperativeDirectory() {
+  if (!cooperativeDirectoryGrid) return;
+  const m = DIRECTORY_COPY[currentLanguage] || DIRECTORY_COPY.fr;
+  document.getElementById("directory-title").textContent = m.title;
+  document.getElementById("directory-intro").textContent = m.intro;
+  const all = typeof COOPS !== "undefined" ? Object.values(COOPS) : [];
+  cooperativeDirectoryGrid.innerHTML = all.map(co => {
+    const desc = (co.d && (co.d[currentLanguage] || co.d.fr)) || "";
+    const site = co.site ? '<a class="directory-outline-button" href="' + esc(co.site) + '" target="_blank" rel="noopener noreferrer">' + m.website + "</a>" : "";
+    return '<article class="directory-card"><h3>' + esc(co.n) + '</h3><p class="directory-description">' + esc(desc) + '</p><p class="directory-location"><span aria-hidden="true">📍</span> ' + esc(co.loc || "Souss-Massa") + '</p><div class="directory-actions">' + site + '<button type="button" class="directory-primary-button" data-directory-products>' + m.products + "</button></div></article>";
+  }).join("");
+}
+cooperativeDirectoryGrid.addEventListener("click", e => {
+  if (!e.target.closest("[data-directory-products]")) return;
+  tabLogin.click();
+  authFeedback.style.color = ""; authFeedback.textContent = (DIRECTORY_COPY[currentLanguage] || DIRECTORY_COPY.fr).loginHint; authFeedback.classList.add("show");
+});
+
+const coopProfileModal = document.getElementById("coop-profile-modal");
+const coopProfileForm = document.getElementById("coop-profile-form");
+const coopProfileImageInput = document.getElementById("coop-profile-image");
+const coopProfileImagePreview = document.getElementById("coop-profile-image-preview");
+let pendingCoopProfileImage = null;
+function openCoopProfileModal() {
+  if (!currentCoop) return;
+  coopProfileForm.reset();
+  document.getElementById("coop-profile-name").value = currentCoop.name || "";
+  document.getElementById("coop-profile-region").value = currentCoop.region || "";
+  document.getElementById("coop-profile-story").value = currentCoop.story || "";
+  document.getElementById("edit-coop-whatsapp").value = currentCoop.wa || "";
+  document.getElementById("edit-coop-website").value = currentCoop.site || "";
+  pendingCoopProfileImage = null; coopProfileImageInput.value = "";
+  coopProfileImagePreview.src = currentCoop.image || ""; coopProfileImagePreview.hidden = !currentCoop.image;
+  coopProfileModal.classList.add("open"); coopProfileModal.setAttribute("aria-hidden", "false");
+}
+function closeCoopProfileModal() { coopProfileModal.classList.remove("open"); coopProfileModal.setAttribute("aria-hidden", "true"); pendingCoopProfileImage = null; }
+function compressCoopPhoto(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onerror = () => reject(new Error("read"));
+    reader.onload = () => {
+      const image = new Image();
+      image.onerror = () => reject(new Error("load"));
+      image.onload = () => {
+        const scale = Math.min(1, 1100 / Math.max(image.width, image.height));
+        const canvas = document.createElement("canvas");
+        canvas.width = Math.round(image.width * scale); canvas.height = Math.round(image.height * scale);
+        const ctx = canvas.getContext("2d"); ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, canvas.width, canvas.height); ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
+        resolve(canvas.toDataURL("image/jpeg", 0.84));
+      };
+      image.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+  });
+}
+const PROFILE_ALERTS = { fr: ["Impossible de lire cette photo.", "Les changements n’ont pas pu être enregistrés. Essayez une photo plus petite."], en: ["This photo could not be read.", "Changes could not be saved. Try a smaller photo."], ar: ["ما قدرناش نقراو هاد الصورة.", "ما قدرناش نحفظو التغييرات. جرب صورة أصغر."] };
+document.getElementById("edit-coop-profile-btn").addEventListener("click", openCoopProfileModal);
+document.getElementById("close-coop-profile-modal").addEventListener("click", closeCoopProfileModal);
+document.getElementById("cancel-coop-profile-modal").addEventListener("click", closeCoopProfileModal);
+coopProfileModal.addEventListener("click", e => { if (e.target === coopProfileModal) closeCoopProfileModal(); });
+coopProfileImageInput.addEventListener("change", async () => {
+  const file = coopProfileImageInput.files[0]; if (!file) return;
+  try { pendingCoopProfileImage = await compressCoopPhoto(file); coopProfileImagePreview.src = pendingCoopProfileImage; coopProfileImagePreview.hidden = false; }
+  catch (_) { alert(PROFILE_ALERTS[currentLanguage][0]); }
+});
+coopProfileForm.addEventListener("submit", e => {
+  e.preventDefault(); if (!currentCoop) return;
+  const updated = AgriStore.update(currentCoop.id, {
+    name: document.getElementById("coop-profile-name").value.trim(),
+    region: document.getElementById("coop-profile-region").value.trim(),
+    story: document.getElementById("coop-profile-story").value.trim(),
+    wa: AgriStore.phone ? AgriStore.phone(document.getElementById("edit-coop-whatsapp").value) : document.getElementById("edit-coop-whatsapp").value.trim(),
+    site: document.getElementById("edit-coop-website").value.trim(),
+    image: pendingCoopProfileImage || currentCoop.image || ""
+  });
+  if (!updated) return alert(PROFILE_ALERTS[currentLanguage][1]);
+  currentCoop = updated; showCoopIdentity(); closeCoopProfileModal();
+});
+
+/* Libellés traduits des nouveaux éléments */
+function applyProfileText() {
+  const t = languageCopy[currentLanguage];
+  document.querySelectorAll('[data-i18n="profileEdit"],[data-i18n="profileEditTitle"],[data-i18n="profileStory"],[data-i18n="profileImage"],[data-i18n="profileImageHelp"],[data-i18n="profileSave"],[data-i18n="websiteOptional"],[data-i18n="whatsappOptional"]').forEach(el => { const k = el.dataset.i18n; if (t[k]) el.textContent = t[k]; });
+  const lbl = document.querySelector('label[for="register-phone"]'); if (lbl && t.whatsappOptional) lbl.textContent = t.whatsappOptional;
+  const x = document.getElementById("close-coop-profile-modal"); if (x && t.close) x.setAttribute("aria-label", t.close);
+  renderCooperativeDirectory();
+}
+document.querySelectorAll(".language-btn").forEach(b => b.addEventListener("click", () => { applyProfileText(); showCoopIdentity(); }));
+applyProfileText(); showCoopIdentity();

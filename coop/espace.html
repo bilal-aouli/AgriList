@@ -71,6 +71,10 @@
             <label for="register-phone" data-i18n-new="phoneLabel">WhatsApp (facultatif)</label>
             <input type="tel" id="register-phone" placeholder="06 00 00 00 00" dir="ltr">
           </div>
+          <div class="field">
+            <label for="coop-website-input" data-i18n="websiteOptional">Site web (facultatif)</label>
+            <input type="url" id="coop-website-input" placeholder="https://..." autocomplete="url">
+          </div>
 
           <div class="field">
             <label for="register-email">E-mail professionnel</label>
@@ -88,19 +92,25 @@
         <p id="access-note" class="access-note">Connectez-vous pour accéder à votre coopérative et à ses produits.</p>
         <div id="auth-feedback" class="feedback-box" aria-live="polite"></div>
       </div>
+      <section id="coop-directory" class="coop-directory" hidden aria-labelledby="directory-title">
+        <div class="directory-heading"><h2 id="directory-title" data-directory-title>Nos coopératives</h2><p id="directory-intro" data-directory-intro>Découvrez les coopératives et leurs produits du terroir.</p></div>
+        <div id="coop-directory-grid" class="coop-directory-grid"></div>
+      </section>
     </section>
 
     <!-- 2. صفحة التعاونية -->
     <section id="coop-section" class="view-section">
       <div class="coop-banner">
         <div class="coop-profile">
-          <img src="../images/agrilink-logo.png" alt="Logo Agrilink" class="coop-avatar">
+          <img src="../images/agrilink-logo.png" alt="Photo de la coopérative" class="coop-avatar" id="coop-avatar-image">
           <div>
             <span class="tag-pill">Coopérative partenaire</span>
             <h2 id="coop-display-name">Votre coopérative</h2>
             <p id="coop-display-location" class="muted">Région et savoir-faire local</p>
+            <div class="coop-contact-links"><a id="coop-whatsapp-link" hidden></a><a id="coop-website-link" hidden></a></div>
           </div>
         </div>
+        <button type="button" id="edit-coop-profile-btn" class="btn-secondary profile-edit-button" data-i18n="profileEdit">Modifier le profil</button>
       </div>
 
       <p class="coop-bio">
@@ -206,6 +216,24 @@
           <button type="button" id="cancel-edit-btn" class="btn-cancel">Annuler</button>
           <button type="submit" class="btn-primary">Enregistrer</button>
         </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="coop-profile-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card coop-profile-modal-card" role="dialog" aria-modal="true" aria-labelledby="coop-profile-modal-title">
+      <div class="modal-header">
+        <h3 id="coop-profile-modal-title" data-i18n="profileEditTitle">Modifier le profil de la coopérative</h3>
+        <button type="button" id="close-coop-profile-modal" class="modal-close" aria-label="Fermer">&times;</button>
+      </div>
+      <form id="coop-profile-form">
+        <div class="field"><label for="coop-profile-name" data-i18n="coopName">Nom de la coopérative</label><input type="text" id="coop-profile-name" required></div>
+        <div class="field"><label for="coop-profile-region" data-i18n="location">Localisation / Région</label><input type="text" id="coop-profile-region" required></div>
+        <div class="field"><label for="coop-profile-story" data-i18n="profileStory">Présentation de la coopérative</label><textarea id="coop-profile-story" rows="4"></textarea></div>
+        <div class="field"><label for="edit-coop-whatsapp" data-i18n="whatsappOptional">WhatsApp (facultatif)</label><input type="tel" id="edit-coop-whatsapp" placeholder="06 00 00 00 00" dir="ltr"></div>
+        <div class="field"><label for="edit-coop-website" data-i18n="websiteOptional">Site web (facultatif)</label><input type="url" id="edit-coop-website" placeholder="https://..."></div>
+        <div class="field"><label for="coop-profile-image" data-i18n="profileImage">Photo de la coopérative (facultative)</label><input type="file" id="coop-profile-image" accept="image/*"><small class="field-hint" data-i18n="profileImageHelp">Ajoutez une photo pour représenter votre coopérative.</small><img id="coop-profile-image-preview" class="profile-image-preview" alt="Aperçu de la coopérative" hidden></div>
+        <div class="modal-actions"><button type="button" id="cancel-coop-profile-modal" class="btn-cancel" data-i18n="cancel">Annuler</button><button type="submit" class="btn-primary" data-i18n="profileSave">Enregistrer le profil</button></div>
       </form>
     </div>
   </div>

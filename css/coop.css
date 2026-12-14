@@ -675,3 +675,34 @@ html[dir="rtl"] .product-footer,html[dir="rtl"] .section-top,html[dir="rtl"] .mo
 
 /* ajouts: liste déroulante des catégories */
 .field select{width:100%;padding:12px 14px;border:1px solid rgba(31,77,43,.2);border-radius:12px;background:#fff;font:inherit;color:inherit}
+
+
+/* ===== Profil + annuaire (v2) ===== */
+.coop-directory{max-width:1040px;margin:2.4rem auto 0}
+.coop-directory[hidden]{display:none!important}
+.directory-heading{margin-bottom:1rem}
+.directory-heading h2{margin:0;color:var(--green-main);font-size:1.55rem}
+.directory-heading p{margin:.25rem 0 0;color:var(--text-muted)}
+.coop-directory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.directory-card{min-width:0;padding:1.15rem 1.25rem;border:1px solid var(--border-thin);border-radius:18px;background:#fff;box-shadow:0 8px 24px rgba(44,54,43,.045)}
+.directory-card h3{margin:0 0 .35rem;color:#35453a;font:650 1.15rem/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0}
+.directory-description{min-height:2.8em;margin:0;color:var(--text-muted);font-size:.88rem;line-height:1.5}
+.directory-location{margin:.65rem 0 .9rem;color:#647065;font-size:.8rem}
+.directory-actions{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+.directory-outline-button,.directory-primary-button{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:.45rem .8rem;border:1px solid #cbd2cb;border-radius:999px;background:#fff;color:#33433a;font:600 .84rem system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.directory-primary-button{border-color:#24523d;border-radius:10px;background:#24523d;color:#fff}
+.directory-primary-button:hover{background:#183d2c}
+.coop-contact-links{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.35rem}
+.coop-contact-links a{color:var(--green-main);font-size:.82rem;font-weight:600;text-decoration:none}
+.coop-contact-links a:hover{text-decoration:underline}
+@media(max-width:850px){.coop-directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.coop-directory{margin-top:1.6rem}.coop-directory-grid{grid-template-columns:1fr}.directory-description{min-height:0}}
+
+.profile-edit-button{align-self:flex-start;white-space:nowrap}
+.coop-avatar#coop-avatar-image{width:76px;height:76px;aspect-ratio:1;object-fit:cover;border-radius:16px;background:#fff}
+.coop-profile-modal-card{width:min(100%,620px);max-height:90vh;overflow:auto}
+#coop-profile-form textarea{width:100%;padding:.7rem .85rem;border:1px solid var(--border-thin);border-radius:var(--radius-md);background:var(--bg-page);color:var(--text-main);font:inherit;resize:vertical;min-height:100px}
+#coop-profile-form input[type="file"]{width:100%;padding:.65rem;border:1px solid var(--border-thin);border-radius:var(--radius-md);background:var(--bg-page);font:inherit}
+.profile-image-preview{display:block;width:auto;max-width:220px;max-height:180px;margin-top:.75rem;border:1px solid var(--border-thin);border-radius:14px;object-fit:cover}
+.profile-image-preview[hidden]{display:none}
+@media(max-width:600px){.profile-edit-button{width:100%}.coop-banner{align-items:stretch}.coop-profile{flex:1}}

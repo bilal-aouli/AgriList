@@ -16,12 +16,12 @@ const AgriStore = (() => {
   const coops = () => read(K.coops);
   const find = id => coops().find(c => c.id === id) || null;
   return {
-    coops, products: () => read(K.products),
-    register({ name, region, email, password, phone: ph }) {
+    coops, phone, products: () => read(K.products),
+    register({ name, region, email, password, phone: ph, website }) {
       email = String(email || '').trim().toLowerCase();
       if (String(password || '').length < 6) return { error: 'short' };
       if (coops().some(c => c.email === email)) return { error: 'exists' };
-      const coop = { id: Date.now().toString(36), name: name.trim(), region: region.trim(), email, wa: phone(ph), pw: hash(email + '|' + password) };
+      const coop = { id: Date.now().toString(36), name: name.trim(), region: region.trim(), email, wa: phone(ph), site: String(website || '').trim(), pw: hash(email + '|' + password) };
       localStorage.setItem(K.coops, JSON.stringify([...coops(), coop]));
       return { coop };
     },
@@ -29,11 +29,18 @@ const AgriStore = (() => {
     login: id => sessionStorage.setItem(K.session, id),
     logout: () => sessionStorage.removeItem(K.session),
     currentCoop: () => find(sessionStorage.getItem(K.session)),
+    /* Met à jour le profil d'une coopérative (nom, région, présentation, photo, WhatsApp, site web) */
+    update(id, patch) {
+      const all = coops(); const i = all.findIndex(c => c.id === id); if (i < 0) return null;
+      all[i] = { ...all[i], ...patch };
+      try { localStorage.setItem(K.coops, JSON.stringify(all)); } catch (e) { return null; }
+      return all[i];
+    },
     /* Ajoute les coopératives locales (et leurs produits) à l'objet COOPS de data.js */
     mergeInto(target) {
       const prods = read(K.products);
       coops().forEach(c => {
-        target['u-' + c.id] = { n: c.name, loc: c.region, wa: c.wa || undefined, d: { fr: '', ar: '', en: '' }, dynamic: true,
+        target['u-' + c.id] = { n: c.name, loc: c.region, wa: c.wa || undefined, site: c.site || undefined, img: c.image || undefined, d: { fr: c.story || '', ar: c.story || '', en: c.story || '' }, dynamic: true,
           products: prods.filter(p => p.coopId === c.id).map(p => ({ id: 'u' + c.id + '-' + p.id, cat: p.categorie, fr: p.nom, ar: p.nom, en: p.nom,
             price: p.prix, size: p.unite || '', desc: { fr: p.details || '', en: p.details || '' }, images: p.image ? [p.image] : [], dynamic: true })) };
       });
