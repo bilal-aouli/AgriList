@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - AgriLink</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/logo-agrilink.png">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+    <header class="site-header">
+    <a href="index.html" class="logo-box"><img src="images/logo-agrilink.png" alt="AgriLink"></a>
+    <nav><a href="index.html">Accueil</a><a href="about.html">À propos</a><a href="index.html#cooperatives">Coopératives</a><a href="produits.html">Produits</a><a href="contact.html" class="active">Contact</a></nav>
+    <div class="head-actions">
+      <span class="lang-switch"><button class="lang-btn" data-lang="ar">AR</button><button class="lang-btn active" data-lang="fr">FR</button><button class="lang-btn" data-lang="en">EN</button></span>
+      <a href="coop/espace.html" class="btn-join"><i class="fa-solid fa-user-group"></i> Nous rejoindre</a>
+    </div>
+  </header>
+
+    <main>
+        <section class="page-hero contact-hero">
+            <div class="hero-text">
+                <h1>Contactez-nous</h1>
+                <p>Nous sommes là pour vous aider ! Contactez-nous pour toute question ou assistance.</p>
+                <span class="hero-line"></span>
+            </div>
+        </section>
+
+        <div class="content">
+            <div class="contact-grid">
+                <div class="form-card">
+                    <h2><i class="fa-solid fa-envelope"></i> Envoyez-nous un message</h2>
+                    <p class="form-intro">Remplissez le formulaire ci-dessous, nous vous répondrons dans les plus brefs délais.</p>
+                    <form id="contactForm">
+                        <div class="field"><i class="fa-solid fa-user"></i><input type="text" placeholder="Votre nom" required></div>
+                        <div class="field"><i class="fa-solid fa-envelope"></i><input type="email" placeholder="Votre email" required></div>
+                        <div class="field"><i class="fa-solid fa-phone"></i><input type="tel" placeholder="Votre téléphone (optionnel)"></div>
+                        <div class="field"><i class="fa-solid fa-table-cells-large"></i>
+                            <select required>
+                                <option value="" selected disabled>Sujet</option>
+                                <option>Question générale</option>
+                                <option>Rejoindre en tant que coopérative</option>
+                                <option>Commande ou produit</option>
+                                <option>Autre</option>
+                            </select>
+                        </div>
+                        <div class="field area"><i class="fa-regular fa-comment-dots"></i><textarea placeholder="Votre message..." required></textarea></div>
+                        <button type="submit" class="submit-btn"><i class="fa-solid fa-paper-plane"></i> Envoyer le message</button>
+                        <div id="formFeedback">Merci ! Votre message a bien été envoyé à l'équipe AgriLink.</div>
+                    </form>
+                </div>
+
+                <aside class="info-cards">
+                    <div class="info-card"><i class="fa-solid fa-location-dot"></i><div><b>Notre localisation</b><span>Souss-Massa, Maroc</span><small>Région Agadir</small></div></div>
+                    <div class="info-card"><i class="fa-solid fa-phone"></i><div><b>Appelez-nous</b><span>+212 6 12 34 56 78</span><small>Du lundi au vendredi, 9h - 18h</small></div></div>
+                    <div class="info-card"><i class="fa-brands fa-whatsapp wa"></i><div><b>WhatsApp</b><span>+212 6 12 34 56 78</span><small>Discutez directement avec nous</small></div></div>
+                    <div class="info-card"><i class="fa-solid fa-envelope"></i><div><b>Écrivez-nous</b><a href="mailto:agrilink@gmail.com"><span>agrilink@gmail.com</span></a><small>Réponse sous 24h</small></div></div>
+                </aside>
+            </div>
+
+            <section class="grow-banner">
+                <img src="images/contact-grow.jpg" alt="Poignée de main entre coopérative et client devant la kasbah">
+                <div>
+                    <h2><i class="fa-solid fa-handshake"></i> Grandissons ensemble</h2>
+                    <p>Votre soutien aide les coopératives locales à prospérer et fait découvrir le meilleur de Souss-Massa à tous.</p>
+                    <a href="index.html#cooperatives" class="btn-join">Découvrir les coopératives <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="foot-logo"><img src="images/logo-agrilink.png" alt="AgriLink"></a>
+        <p>AgriLink — Le lien entre nos coopératives et notre terroir.</p>
+        <p class="foot-tag">Ensemble pour une économie locale plus forte</p>
+      </div>
+      <div class="foot-col">
+        <h4>Liens rapides</h4>
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="index.html#cooperatives">Coopératives</a>
+        <a href="produits.html">Produits</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="foot-col">
+        <h4>Suivez-nous</h4>
+        <div class="foot-social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="mailto:agrilink@gmail.com"><i class="fa-solid fa-envelope"></i> agrilink@gmail.com</a>
+        <a href="contact.html"><i class="fa-solid fa-phone"></i> +212 6 12 34 56 78</a>
+        <span><i class="fa-solid fa-location-dot"></i> Souss-Massa, Maroc</span>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 AgriLink. Tous droits réservés.</span><span>Souss-Massa, Maroc</span></div>
+  </footer>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('formFeedback').style.display = 'block';
+            this.reset();
+        });
+    </script>
+
+    <script src="js/lang.js"></script>
+</body>
+</html>
